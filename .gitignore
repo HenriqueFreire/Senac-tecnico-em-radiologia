@@ -1,1 +1,5 @@
 Imagens-Aleatorias
+*.env
+.env
+blog-portfólio/.env
+blog/.env
