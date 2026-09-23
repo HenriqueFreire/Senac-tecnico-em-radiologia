@@ -5,6 +5,7 @@ categories: [UC1, Calculos Operacionais e Fisica Radiologica]
 tags: [calculos-operacionais, kv-2e-c, espessometro, caliper, constante-do-aparelho, mas, tempo-de-exposicao, miliamperagem, senac]
 description: "Guia definitivo sobre a matemática da exposição radiográfica: medição com espessômetro, fórmula fundamental de tensão (kV = 2e + C), determinação da constante do aparelho e cálculo de mAs por região anatômica."
 mermaid: true
+math: true
 image:
   path: /assets/img/posts/uc1-calculos-operacionais-tabela-kv-mas.jpg
   alt: Projeção de aula no Senac contendo a tabela de espessuras anatômicas e formulações matemáticas de kV, mAs e tempo de exposição

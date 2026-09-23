@@ -4,6 +4,7 @@ date: 2026-06-28 10:00:00 -0300
 categories: [UC6, Controle de Qualidade]
 tags: [controle-de-qualidade, testes-de-constancia, campo-luminoso, raio-central, teste-de-epis, rdc-611, anvisa, senac]
 description: "Aprenda o passo a passo prático dos testes de colimação (teste das moedas), perpendicularidade do feixe central e a rotina anual de inspeção radiológica em aventais de chumbo."
+math: true
 image:
   path: /assets/img/posts/testes-constancia-campo-raio-epis.jpg
   alt: Testes de controle de qualidade em radiodiagnóstico (teste das moedas, alinhamento do raio central e escopia de aventais)

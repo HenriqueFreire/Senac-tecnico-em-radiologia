@@ -5,6 +5,7 @@ categories: [UC1, Fisica da Imagem]
 tags: [fisica-das-radiacoes, tubo-de-coolidge, emissao-termoionica, efeito-anodico, bremsstrahlung, radiacao-caracteristica, catodo-anodo, foco-fino-foco-grosso, senac]
 description: "Um guia técnico sobre a física do tubo de raios X moderno: a revolução de William Coolidge, emissão termoiônica, ânodo giratório, dissipação térmica, efeito Heel (anódico) e os espectros de radiação de frenagem e característica."
 mermaid: true
+math: true
 image:
   path: /assets/img/posts/uc1-fator-exposicao.jpg
   alt: Esquema em corte de um tubo de raios X moderno com catodo, anodo giratório, rotor e feixe de fótons útil

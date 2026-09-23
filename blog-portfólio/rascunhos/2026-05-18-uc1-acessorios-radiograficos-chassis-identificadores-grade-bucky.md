@@ -1,17 +1,19 @@
 ---
 title: "UC1: Prática de Laboratório — Acessórios Radiográficos, Formatos de Chassis, Identificadores Plumbíferos e Grade Bucky"
 date: 2026-05-18 08:30:00 -0300
-categories: [UC1 - Preparo de Equipamentos e Acessórios, Aulas Práticas e Laboratório]
-tags: [chassis radiograficos, identificador plumbifero, grade bucky, acessorios radiologicos, ecras intensificadores, pratica profissional, senac campinas, crtr]
+categories: [UC1, Aulas Práticas e Laboratório]
+tags: [chassis radiograficos, identificador plumbifero, grade bucky, acessorios radiologicos, ecras intensificadores, pratica profissional, senac, crtr]
 description: "Guia completo de laboratório sobre o manuseio de acessórios radiológicos: padronização de chassis (13x18 a 35x43 cm), ecrãs intensificadores, regras de ouro do identificador plumbífero (D/E) e operação da gaveta Bucky."
+mermaid: true
+math: true
 image:
   path: /assets/img/posts/uc1-chassis-radiograficos-formatos.jpg
   alt: Formatos padronizados de chassis radiográficos, identificadores de chumbo e acessórios de laboratório
 ---
 
-O sucesso de um exame radiológico não depende exclusivamente da escolha matemática dos kilovolts ($kV$) e miliamperes-segundo ($mAs$). Antes mesmo de energizar o painel de comando, o técnico em radiologia toma uma série de decisões físicas cruciais: a seleção do formato adequado do **chassi radiográfico (cassete)**, a orientação espacial do filme/detector, a fixação correta do **identificador plumbífero** e o acoplamento seguro na **gaveta Bucky**.
+O sucesso de um exame radiológico não depende exclusivamente da escolha matemática dos kilovolts (kV) e miliamperes-segundo (mAs). Antes mesmo de energizar o painel de comando, o técnico em radiologia toma uma série de decisões físicas cruciais: a seleção do formato adequado do **chassi radiográfico (cassete)**, a orientação espacial do filme/detector, a fixação correta do **identificador plumbífero** e o acoplamento seguro na **gaveta Bucky**.
 
-Na **aula prática do dia 18 de maio de 2026 da UC1** no laboratório de radiologia do Senac Campinas, realizamos um treinamento intensivo de bancada e sala de exames dedicado ao reconhecimento, manuseio e padronização de todos os acessórios operacionais da radiologia médica.
+Na **aula prática da UC1** no laboratório de radiologia do Senac, realizamos um treinamento intensivo de bancada e sala de exames dedicado ao reconhecimento, manuseio e padronização de todos os acessórios operacionais da radiologia médica.
 
 ![Formatos padronizados de chassis radiográficos e acessórios de laboratório](/assets/img/posts/uc1-chassis-radiograficos-formatos.jpg)
 *Formatos padronizados de chassis radiográficos (13x18 a 35x43 cm) utilizados no laboratório de práticas radiológicas.*
@@ -24,9 +26,9 @@ O **chassi radiográfico** é um invólucro rígido, estanque à luz visível, p
 
 ```mermaid
 flowchart TD
-    subgraph AnatomiaDoChassi ["Estrutura Física do Chassi Radiográfico"]
-        A["Face Anterior (Frente)<br/>• Fibra de carbono ou alumínio leve<br/>• Baixo número atômico (Z)<br/>• Mínima atenuação do feixe primário"]
-        B["Ecrã Intensificador Anterior<br/>• Fósforos de Terras Raras (Gd, La)<br/>• Converte Raios X em Luz Visível"]
+    subgraph ESTRUTURA["Camadas do Chassi Radiográfico"]
+        A["Face Anterior Radiotransparente<br/>• Baixo Z: Fibra de carbono ou plástico<br/>• Entrada do Feixe Primário"]
+        B["Ecrã Intensificador Anterior<br/>• Fósforos de Terras Raras (Gadolínio/Lantânio)<br/>• Converte Raios X em Luz"]
         C["Filme Radiográfico / Placa CR<br/>• Emulsão sensível de haletos de prata<br/>• Captura a Imagem Latente"]
         D["Ecrã Intensificador Posterior<br/>• Reforça a luminescência no dorso"]
         E["Camada Protetora de Chumbo (Dorso)<br/>• Lâmina de Pb na face posterior<br/>• Absorve a radiação retroespalhada (backscatter)"]
@@ -38,7 +40,7 @@ flowchart TD
 ### Principais Componentes Estruturais:
 1. **Face Anterior (Lado de Exposição)**: Confeccionada com materiais de baixo número atômico ($Z$), como fibra de carbono, magnésio ou plástico especial. Permite a penetração máxima do feixe de raios X com mínima atenuação.
 2. **Ecrãs Intensificadores (*Screens*)**: Telas recobertas por fósforos de terras raras (Oxissulfeto de Gadolínio dopado com Térbio ou Oxibrometo de Lantânio). Quando atingidos por um único fóton de raios X, emitem milhares de fótons de luz visível (verde ou azul), sensibilizando o filme:
-   * **Benefício Biológico**: Reduz em mais de $95\%$ a dose de radiação necessária no paciente em comparação à exposição direta do filme (aplicação direta do Princípio ALARA).
+   * **Benefício Biológico**: Reduz em mais de 95% a dose de radiação necessária no paciente em comparação à exposição direta do filme (aplicação direta do Princípio ALARA).
 3. **Lâmina Plumbífera Posterior**: Uma fina folha de chumbo instalada na face de fechamento traseira. Sua função é absorver a **radiação retroespalhada (*backscatter*)** proveniente da mesa ou da parede, impedindo que ela retorne e vele o filme pelo verso.
 4. **Almofada de Pressão e Travas**: Camada de feltro ou espuma de alta densidade que comprime o filme uniformemente contra os ecrãs ao travar o chassi, eliminando bolsas de ar que causariam borramento localizado da imagem.
 
@@ -50,11 +52,11 @@ Na rotina clínica hospitalar, a escolha do tamanho do chassi é regida pela reg
 
 | Formato Nominal (cm) | Equivalente em Polegadas | Indicação Anatômica e Aplicações Clínicas Típicas |
 | :---: | :---: | :--- |
-| **$13 \times 18\text{ cm}$** | $5 \times 7''$ | Quirodáctilos (dedos da mão) isolados, pododáctilos (dedos do pé), articulações interfalangianas, exames pediátricos de neonatologia e estruturas faciais focalizadas (ex: OPN com colimação). |
-| **$18 \times 24\text{ cm}$** | $8 \times 10''$ | Mão (PA, Oblíqua, Perfil), Punho (PA, Perfil, Série de Escafoide), Antepé, Calcâneo (Axial/Perfil), Articulação Temporomandibular (ATM) e Seios da Face pediátricos. |
-| **$24 \times 30\text{ cm}$** | $10 \times 12''$ | Crânio (AP, Perfil, Towne), Seios Paranasais (Waters, Caldwell), Coluna Cervical, Clavícula, Escápula, Cotovelo, Antebraço adulto, Pé e Tornozelo. |
-| **$30 \times 40\text{ cm}$** | $12 \times 15''$ | Perna (Tíbia e Fíbula incluindo joelho e tornozelo), Úmero (incluindo ombro e cotovelo), Coluna Torácica, Coluna Lombar e Bacia infantil/adolescente. |
-| **$35 \times 43\text{ cm}$** | $14 \times 17''$ | **Tórax Adulto** (PA e Perfil), **Abdômen Simples** (AP em decúbito ou ortostase), **Bacia / Pelve Adulta** (AP panorâmica), **Fêmur Adulto** (posicionado em diagonal) e estudos de **Escanometria**. |
+| **13 × 18 cm** | 5 × 7" | Quirodáctilos (dedos da mão) isolados, pododáctilos (dedos do pé), articulações interfalangianas, exames pediátricos de neonatologia e estruturas faciais focalizadas (ex: OPN com colimação). |
+| **18 × 24 cm** | 8 × 10" | Mão (PA, Oblíqua, Perfil), Punho (PA, Perfil, Série de Escafoide), Antepé, Calcâneo (Axial/Perfil), Articulação Temporomandibular (ATM) e Seios da Face pediátricos. |
+| **24 × 30 cm** | 10 × 12" | Crânio (AP, Perfil, Towne), Seios Paranasais (Waters, Caldwell), Coluna Cervical, Clavícula, Escápula, Cotovelo, Antebraço adulto, Pé e Tornozelo. |
+| **30 × 40 cm** | 12 × 15" | Perna (Tíbia e Fíbula incluindo joelho e tornozelo), Úmero (incluindo ombro e cotovelo), Coluna Torácica, Coluna Lombar e Bacia infantil/adolescente. |
+| **35 × 43 cm** | 14 × 17" | **Tórax Adulto** (PA e Perfil), **Abdômen Simples** (AP em decúbito ou ortostase), **Bacia / Pelve Adulta** (AP panorâmica), **Fêmur Adulto** (posicionado em diagonal) e estudos de **Escanometria**. |
 
 ![Identificadores de chumbo e gaveta Bucky no laboratório](/assets/img/posts/uc1-identificadores-plumbiferos-gaveta-bucky.jpg)
 *Posicionamento de identificadores de chumbo e verificação do alinhamento central na gaveta Bucky.*

@@ -4,6 +4,7 @@ date: 2026-06-25 14:00:00 -0300
 categories: [UC6, Historia e Legislacao]
 tags: [historia-da-radiologia, cnen, anvisa, conter, césio-137, chernobyl, rdc-611, alara, senac]
 description: "Uma análise histórica e regulatória da radiação ionizante: dos pioneiros às tragédias de Hiroshima, Chernobyl e Goiânia, a divisão entre CNEN e ANVISA e a responsabilidade legal do Técnico em Radiologia."
+math: true
 image:
   path: /assets/img/posts/historia-radiacao-legislacao.jpg
   alt: Linha do tempo histórica da física das radiações, marcos regulatórios e proteção radiológica

@@ -65,7 +65,11 @@ Ao gerar ou revisar qualquer artigo para publicação:
 
 ## 🛠️ 5. Comandos Úteis para o Antigravity CLI
 
-* **Sincronizar Notion com o Blog**:
+* **Sincronizar Rascunhos Locais com o Kanban do Notion**:
+  ```bash
+  python3 blog-portfólio/scripts/upload_to_notion.py
+  ```
+* **Sincronizar Páginas Prontas do Notion com o Blog**:
   ```bash
   python3 blog-portfólio/scripts/notion_sync.py
   ```

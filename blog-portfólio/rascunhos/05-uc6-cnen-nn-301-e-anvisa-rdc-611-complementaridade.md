@@ -4,6 +4,7 @@ date: 2026-06-26 10:00:00 -0300
 categories: [UC6, Legislacao e Radioprotecao]
 tags: [cnen-nn-301, rdc-611, anvisa, cnen, protecao-radiologica, controle-de-qualidade, alara, senac]
 description: "Uma análise técnica sobre a CNEN como órgão regulador máximo nacional e a ANVISA no setor de saúde, demonstrando como a NN 3.01 e a RDC 611 se complementam na prática do Técnico em Radiologia."
+math: true
 image:
   path: /assets/img/posts/cnen-nn301-anvisa-rdc611.jpg
   alt: Comparativo e complementaridade entre as normas CNEN NN 3.01 e ANVISA RDC 611

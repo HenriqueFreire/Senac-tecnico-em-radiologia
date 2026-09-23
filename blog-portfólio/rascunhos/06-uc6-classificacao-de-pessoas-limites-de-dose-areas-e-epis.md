@@ -4,6 +4,7 @@ date: 2026-06-27 10:00:00 -0300
 categories: [UC6, Protecao Radiologica]
 tags: [classificacao-de-pessoas, limites-de-dose, zoneamento-de-areas, area-controlada, epis, dosimetro, cnen-nn-301, rdc-611, senac]
 description: "Um guia técnico completo sobre como a CNEN NN 3.01 e a ANVISA RDC 611 classificam indivíduos, delimitam doses anuais, categorizam áreas (controladas, supervisionadas e livres) e exigem o uso de dosímetros e EPIs."
+math: true
 image:
   path: /assets/img/posts/classificacao-pessoas-areas-epis.jpg
   alt: Esquema demonstrativo de classificação de pessoas, zoneamento de áreas radiológicas e equipamentos de proteção

@@ -5,6 +5,7 @@ categories: [UC1, Calculos Operacionais e Fisica Radiologica]
 tags: [calculos-operacionais, fatores-de-compensacao, dfofi, lei-do-inverso-do-quadrado, gesso, osteoporose, cilindro-de-extensao, senac]
 description: "O guia técnico avançado de compensações radiográficas: ajustes de kV para gesso seco/úmido, patologias ósseas, densidade tecidual, variação de distância foco-filme e aplicação da Lei do Inverso do Quadrado da Distância."
 mermaid: true
+math: true
 image:
   path: /assets/img/posts/uc1-tabela-geral-compensacoes-kvs.jpg
   alt: Tabela geral de compensações de fatores de exposição radiográfica e fórmulas de distância no Senac
