@@ -11,8 +11,6 @@ image:
   alt: Esquema em corte de um tubo de raios X moderno com catodo, anodo giratório, rotor e feixe de fótons útil
 ---
 
-![Física da formação de imagem e tubo de raios X de Coolidge](/assets/img/posts/uc1-fator-exposicao.jpg)
-
 Em 1895, Wilhelm Röntgen descobriu os raios X utilizando um tubo de gás de Crookes — um equipamento instável, com baixa reprodutibilidade e no qual a quantidade de radiação gerada dependia da quantidade residual de gás no interior da ampola. 
 
 A grande revolução que transformou a radiologia diagnóstica em uma ciência médica precisa ocorreu em **1913**, quando o físico norte-americano **William David Coolidge** desenvolveu o **tubo termoiônico a vácuo (Tubo de Coolidge)**. 
@@ -73,7 +71,7 @@ flowchart TD
 ---
 
 ### A. O Catodo (Pólo Negativo — A Fonte de Elétrons)
-* **Filamentos de Tungstênio ($W$):** O tungstênio é escolhido por seu **elevadíssimo ponto de fusão ($3.422^\circ\text{C}$)** e por não evaporar facilmente sob calor intenso.
+* **Filamentos de Tungstênio (W):** O tungstênio é escolhido por seu **elevadíssimo ponto de fusão (3.422 °C)** e por não evaporar facilmente sob calor intenso.
 * **Capa Focalizadora (*Focusing Cup*):** Estrutura de molibdênio ou níquel com carga negativa que envolve os filamentos. Sua função eletrostática é **confinar e direcionar a nuvem de elétrons** (efeito de carga espacial) para que colidam em uma área minúscula e precisa do ânodo chamada **Ponto Focal**.
 * **Duplo Filamento (Foco Fino vs. Foco Grosso):**
   * **Foco Fino ($0,6\text{ mm}$):** Utiliza correntes baixas ($\le 100\text{ mA}$). Produz máxima resolução espacial e detalhe anatômico (ideal para extremidades: mão, punho, dedos, antebraço).
@@ -135,7 +133,7 @@ flowchart TD
 
 ## 5. O Efeito Anódico (Efeito Heel): Aplicação Prática no Posicionamento
 
-Devido ao ângulo de inclinação do ânodo ($7^\circ\text{ a }20^\circ$) e ao fato de os raios X serem produzidos alguns micrômetros dentro da estrutura do alvo, os fótons que saem em direção ao lado do ânodo precisam atravessar uma espessura maior de material do próprio disco metálico, sofrendo **autoatenuação**.
+Devido ao ângulo de inclinação do ânodo (7° a 20°) e ao fato de os raios X serem produzidos alguns micrômetros dentro da estrutura do alvo, os fótons que saem em direção ao lado do ânodo precisam atravessar uma espessura maior de material do próprio disco metálico, sofrendo **autoatenuação**.
 
 ```mermaid
 flowchart LR
@@ -144,6 +142,9 @@ flowchart LR
         C["Lado do CATODO (-)"] -->|Menor atenuação interna| I2["Intensidade Maior (Mais fótons / Feixe mais penetrante)"]
     end
 ```
+
+![Esquema do Tubo de Raios X de Coolidge e curva de intensidade do Efeito Anódico (Heel Effect)](/assets/img/posts/tubo-coolidge-efeito-anodico.jpg)
+*Figura 1: Anatomia interna do tubo de raios X com ânodo giratório e gradiente de intensidade do feixe pelo Efeito Anódico.*
 
 ### 💡 A Regra de Ouro do Efeito Heel para o Técnico:
 
@@ -172,3 +173,13 @@ flowchart LR
 ## 💡 Conclusão
 
 Compreender a física do tubo de Coolidge liberta o técnico da dependência cega de "tabelinhas pré-programadas". Ao entender a termodinâmica do ânodo, o limite dos pontos focais e o comportamento da radiação de frenagem e do efeito Heel, o profissional passa a operar a máquina com **domínio técnico absoluto, garantindo excelência diagnóstica com a menor dose possível**.
+
+---
+
+### 📚 Referências Bibliográficas
+
+1. **BUSHONG, Stewart C.** *Ciência Radiológica para Tecnólogos: Física, Biologia e Proteção*. 10. ed. Rio de Janeiro: Elsevier, 2017.
+2. **BONTRAGER, Kenneth L.; LAMPIGNANO, John P.** *Tratado de Posicionamento Radiográfico e Anatomia Associada*. 8. ed. Rio de Janeiro: Elsevier, 2015.
+3. **BIASOLI, Nair Schiavon.** *Radiologia — Técnicas Radiográficas*. 5. ed. São Paulo: Santos, 2009.
+4. **SCAFF, Luiz Antonio Medeiros.** *Física da Radioterapia e do Radiodiagnóstico*. São Paulo: Sarvier, 1997.
+
