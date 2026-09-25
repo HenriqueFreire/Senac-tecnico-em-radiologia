@@ -164,6 +164,17 @@ Entre a realização de um exame e outro, a sala de raios X deve passar pela des
 
 ## 💡 Conclusão
 
-A técnica radiográfica perfeita — com o $kV$ ideal, o $mAs$ preciso e o posicionamento impecável — não tem qualquer valor terapêutico se o exame transmitir uma infecção hospitalar ao paciente ou expuser o profissional a contaminações evitáveis.
+A técnica radiográfica perfeita — com o kV ideal, o mAs preciso e o posicionamento impecável — não tem qualquer valor terapêutico se o exame transmitir uma infecção hospitalar ao paciente ou expuser o profissional a contaminações evitáveis.
 
 Ser um Técnico em Radiologia de destaque exige **disciplina cirúrgica na biossegurança**: lavar as mãos com técnica impecável, cumprir a NR-32 sem concessões e cuidar dos equipamentos de proteção com o máximo zelo profissional.
+
+---
+
+### 📚 Referências Bibliográficas e Normativas
+
+1. **BRASIL. Ministério do Trabalho e Emprego.** *Norma Regulamentadora nº 32 (NR-32): Segurança e Saúde no Trabalho em Serviços de Saúde*. Brasília: MTE, 2005.
+2. **AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA (ANVISA).** *Segurança do Paciente em Serviços de Saúde: Higienização das Mãos*. Brasília: ANVISA, 2009.
+3. **ORGANIZAÇÃO MUNDIAL DA SAÚDE (OMS).** *Manual para Observadores: Estratégia Multimodal da OMS para a Melhoria da Higienização das Mãos*. Genebra: OMS, 2009.
+4. **COMISSÃO NACIONAL DE ENERGIA NUCLEAR (CNEN).** *Diretrizes Básicas de Proteção Radiológica (CNEN NN 3.01)*. Rio de Janeiro: CNEN, 2014.
+5. **BONTRAGER, Kenneth L.; LAMPIGNANO, John P.** *Tratado de Posicionamento Radiográfico e Anatomia Associada*. 8. ed. Rio de Janeiro: Elsevier, 2015.
+
