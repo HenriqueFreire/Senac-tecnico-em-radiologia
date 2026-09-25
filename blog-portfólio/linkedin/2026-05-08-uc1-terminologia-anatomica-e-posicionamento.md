@@ -6,7 +6,7 @@
 
 Essa foi uma das primeiras lições que martelaram na minha cabeça nas aulas práticas de posicionamento no laboratório do Senac.
 
-Como desenvolvedor, quando penso em renderização 3D, penso em eixos cartesianos $(X, Y, Z)$, vetores de câmera e planos de projeção. Na radiologia médica, a lógica espacial é rigorosamente a mesma — só que o objeto de estudo é a anatomia humana e a "câmera" emite radiação ionizante.
+Como desenvolvedor, quando penso em renderização 3D, penso em eixos cartesianos (X, Y, Z), vetores de câmera e planos de projeção. Na radiologia médica, a lógica espacial é rigorosamente a mesma — só que o objeto de estudo é a anatomia humana e a "câmera" emite radiação ionizante.
 
 Confundir a postura física com a trajetória do feixe é a maior pegadinha de quem está começando:
 
