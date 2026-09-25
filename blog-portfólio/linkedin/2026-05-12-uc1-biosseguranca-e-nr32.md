@@ -2,11 +2,11 @@
 
 ## 📌 Texto Principal (Versão Programada com Link Direto no Post)
 
-Na segurança de software, falamos em "Zero Trust" e higienização de inputs para proteger sistemas. Na radiologia médica, a segurança é física e biológica: dentro de uma sala de raios X, o profissional lida com um **duplo risco** — a radiação ionizante invisível e o risco biológico da contaminação cruzada. Um disparo tecnicamente perfeito não tem valor algum se o chassi ou o console de comando transmitirem uma infecção hospitalar ao paciente.
+Na segurança de software, falamos em "Zero Trust" e higienização de inputs para proteger sistemas. Na radiologia médica, a segurança é física e biológica: dentro de uma sala de raios X, o profissional lida com um duplo risco — a radiação ionizante invisível e o risco biológico da contaminação cruzada. Um disparo tecnicamente perfeito não tem valor algum se o chassi ou o console de comando transmitirem uma infecção hospitalar ao paciente.
 
-Nas aulas práticas de biossegurança do Senac, a regra de ouro da NR-32 é o **Adorno Zero**: alianças, relógios e pulseiras são proibidos porque acumulam colônias bacterianas que a lavagem convencional não remove, além de rasgarem luvas e gerarem artefatos radiográficos. Junto a isso, aplicamos os 5 momentos da OMS/ANVISA e a técnica dos 11 movimentos de fricção — onde o chassi e a mesa Bucky são desinfetados rigorosamente com álcool 70% entre cada atendimento.
+Nas aulas práticas de biossegurança do Senac, a regra de ouro da NR-32 é o Adorno Zero: alianças, relógios e pulseiras são proibidos porque acumulam colônias bacterianas que a lavagem convencional não remove, além de rasgarem luvas e gerarem artefatos radiográficos. Junto a isso, aplicamos os 5 momentos da OMS/ANVISA e o protocolo rigoroso de higienização das mãos em 11 passos — onde o chassi e a mesa Bucky são desinfetados com álcool 70% entre cada atendimento.
 
-Por fim, o mandamento sagrado da radioproteção: **avental de chumbo NUNCA deve ser dobrado**. Dobrar a vestimenta causa microfraturas internas nas lâminas plumbíferas, criando fendas invisíveis a olho nu por onde a radiação vaza diretamente para o operador. A disciplina técnica em biossegurança é o que garante a integridade de quem cuida e de quem é cuidado.
+Por fim, o mandamento sagrado da radioproteção: avental de chumbo NUNCA deve ser dobrado. Dobrar a vestimenta causa microfraturas internas nas lâminas plumbíferas, criando fendas invisíveis a olho nu por onde a radiação vaza diretamente para o operador. A disciplina técnica em biossegurança é o que garante a integridade de quem cuida e de quem é cuidado.
 
 🔗 Leia o artigo técnico completo com o protocolo de higienização, diretrizes da NR-32 e conservação de EPIs:
 https://henriquefreire.github.io/posts/uc1-biosseguranca-higienizacao-das-maos-paramentacao-e-nr32/
