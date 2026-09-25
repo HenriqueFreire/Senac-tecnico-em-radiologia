@@ -41,5 +41,11 @@ O guia técnico completo com tabelas de marcos anatômicos, classificação de i
 
 ---
 
-## 🖼️ Mídia Anexa
-* Imagem de capa: `blog-portfólio/blog/assets/img/posts/marcos-anatomicos-cabeca.jpg`
+## 🖼️ Mídia Anexa (Opções para publicação)
+* **Opção 1 (Recomendada — Imagem Única)**: `blog-portfólio/blog/assets/img/posts/planos-anatomicos-radiologia.jpg` *(Infográfico 3D dos planos Sagital, Coronal, Axial e Oblíquo)*
+* **Opção 2 (Marcos Craniométricos)**: `blog-portfólio/blog/assets/img/posts/marcos-anatomicos-cabeca.jpg` *(Slide com Glabela, Násio, Acântio, Gônio e MAE)*
+* **Opção 3 (Formato Carrossel/PDF)**:
+  1. Slide 1: `planos-anatomicos-radiologia.jpg` (Os 4 Planos Anatômicos)
+  2. Slide 2: `marcos-anatomicos-cabeca.jpg` (Marcos de Superfície)
+  3. Slide 3: `pronacao-supinacao-antebraco.jpg` (Movimentos: Pronação vs Supinação)
+  4. Slide 4: `rotacao-inclinacao-planos.jpg` ou `eversao-inversao-tornozelo.jpg` (Manobras Articulares)
