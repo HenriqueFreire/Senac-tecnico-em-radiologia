@@ -1,34 +1,12 @@
-# 📱 Post LinkedIn — UC1: Terminologia Anatômica, Vetores e as Regras de Ouro do Posicionamento
+# 📱 Post LinkedIn — UC1: Terminologia Anatômica, Vetores e Posicionamento Radiográfico
 
-## 📌 Texto Principal
+## 📌 Texto Principal (Versão Simplificada em 3 Parágrafos)
 
-"Não existe raio-X deitado." 🚫
+"Não existe 'raio-X deitado'." Essa foi uma das primeiras correções que ouvi nas aulas práticas do Senac. Como desenvolvedor, estou acostumado a pensar em eixos cartesianos (X, Y, Z) e planos de corte em renderização 3D. Na radiologia médica a lógica espacial é a mesma: o paciente assume uma **Posição** física no espaço (Decúbito Dorsal, Ventral, Lateral, Ortostase), enquanto o Raio Central (RC) executa uma **Incidência** com vetor e trajetória próprios (AP, PA, Perfil, Oblíqua, Axial).
 
-Essa foi uma das primeiras lições que martelaram na minha cabeça nas aulas práticas de posicionamento no laboratório do Senac.
+Confundir a postura física com a trajetória do feixe é o erro clássico de quem está começando. Para garantir diagnóstico médico seguro no primeiro disparo e respeitar o princípio ALARA, seguimos as regras de ouro da literatura clássica (Bontrager): realizar no mínimo duas projeções ortogonais a 90° (uma visão 2D isolada esconde fraturas), incluir sempre as duas articulações em ossos longos e posicionar rigorosamente o marcador radiopaco de lateralidade (D/E).
 
-Como desenvolvedor, quando penso em renderização 3D, penso em eixos cartesianos (X, Y, Z), vetores de câmera e planos de projeção. Na radiologia médica, a lógica espacial é rigorosamente a mesma — só que o objeto de estudo é a anatomia humana e a "câmera" emite radiação ionizante.
-
-Confundir a postura física com a trajetória do feixe é a maior pegadinha de quem está começando:
-
-🔹 Posição do Paciente: É a postura corporal na mesa ou estativa (Decúbito Dorsal, Ventral, Lateral, Ortostático, Fowler, Sims).
-🔹 Incidência (Projeção): É o vetor do Raio Central (RC) atravessando a estrutura do ponto de entrada até o detector (AP, PA, Perfil, Oblíqua, Axial, Tangencial).
-
-Ou seja: você não faz um "raio-X deitado", você faz uma *Incidência Ântero-Posterior (AP) com o paciente em Decúbito Dorsal*.
-
-Além disso, para transformar essa geometria em diagnóstico médico indiscutível no primeiro disparo (respeitando o ALARA), a literatura clássica (Bontrager) nos dá as 3 Regras de Ouro:
-
-1️⃣ Mínimo de 2 projeções ortogonais a 90°
-Uma imagem 2D esconde fraturas alinhadas ao feixe. Se você não fizer AP + Perfil, está operando às cegas.
-
-2️⃣ Incluir as 2 articulações em ossos longos
-Vai radiografar antebraço ou perna? Punho e cotovelo (ou joelho e tornozelo) precisam estar no mesmo filme para não deixar luxações associadas passarem despercebidas.
-
-3️⃣ Identificador radiopaco (D/E) milimetricamente posicionado
-Sem marcador de lateralidade na borda correta, a imagem perde seu valor médico-legal.
-
-Dominar os planos (Sagital, Coronal, Axial) e os marcos de superfície (Glabela, Násio, Acântio, Gônio, MAE) é o que separa um operador que apenas "aperta botão" de um profissional que entrega precisão diagnóstica.
-
-O guia técnico completo com tabelas de marcos anatômicos, classificação de incidências e diagramas cinéticos está no 1º comentário 👇
+Dominar planos anatômicos e marcos de superfície é o que separa quem apenas "aperta botão" de um profissional que entrega precisão diagnóstica. O artigo técnico completo com infográfico 3D dos planos, catálogo de incidências e diagramas cinéticos está no 1º comentário! 👇
 
 #Radiologia #TecnicoEmRadiologia #PosicionamentoRadiografico #Bontrager #RoadToCRTR #DiagnosticoPorImagem #Senac #AnatomiaHumana #ProtecaoRadiologica
 
@@ -36,16 +14,16 @@ O guia técnico completo com tabelas de marcos anatômicos, classificação de i
 
 ## 💬 1º Comentário
 
-📖 Artigo completo no blog com catálogo ilustrado de incidências, marcos craniométricos e regras de ouro:
+📖 Artigo completo no blog com infográfico 3D, marcos craniométricos e regras de ouro:
 👉 https://henriquefreire.github.io/posts/uc1-terminologia-anatomica-incidencias-e-posicionamento/
 
 ---
 
 ## 🖼️ Mídia Anexa (Opções para publicação)
 * **Opção 1 (Recomendada — Imagem Única)**: `blog-portfólio/blog/assets/img/posts/planos-anatomicos-radiologia.jpg` *(Infográfico 3D dos planos Sagital, Coronal, Axial e Oblíquo)*
-* **Opção 2 (Marcos Craniométricos)**: `blog-portfólio/blog/assets/img/posts/marcos-anatomicos-cabeca.jpg` *(Slide com Glabela, Násio, Acântio, Gônio e MAE)*
-* **Opção 3 (Formato Carrossel/PDF)**:
+* **Opção 2 (Marcos Craniométricos)**: `blog-portfólio/blog/assets/img/posts/marcos-anatomicos-cabeca.jpg` *(Slide de marcos de cabeça e face)*
+* **Opção 3 (Carrossel PDF de 4 Slides)**:
   1. Slide 1: `planos-anatomicos-radiologia.jpg` (Os 4 Planos Anatômicos)
   2. Slide 2: `marcos-anatomicos-cabeca.jpg` (Marcos de Superfície)
-  3. Slide 3: `pronacao-supinacao-antebraco.jpg` (Movimentos: Pronação vs Supinação)
+  3. Slide 3: `pronacao-supinacao-antebraco.jpg` (Cinética: Supinação vs Pronação)
   4. Slide 4: `rotacao-inclinacao-planos.jpg` ou `eversao-inversao-tornozelo.jpg` (Manobras Articulares)
