@@ -4,7 +4,7 @@
 
 Você confiaria em uma máquina que desperdiça 99% da sua energia para entregar apenas 1% de resultado útil? Na radiologia médica, essa é a realidade da física: quando elétrons em altíssima velocidade colidem contra o alvo de tungstênio no Tubo de Coolidge, mais de 99% da energia cinética vira calor instantâneo — e menos de 1% se transforma nos fótons de raios X que formam a imagem diagnóstica.
 
-Nas aulas teóricas e práticas da UC1 no Senac, descobrimos que esse "calor extremo" foi domado por pura engenharia: vácuo de alto grau, ânodo giratório a até 10.000 RPM e banho de óleo dielétrico. Mas a física impõe outro fenômeno fundamental no posicionamento: o **Efeito Anódico (Efeito Heel)**. Devido à inclinação do disco metálico, o feixe de radiação sai mais intenso do lado do Catodo (-) e mais fraco do lado do Ânodo (+).
+Nas aulas teóricas e práticas da UC1 no Senac, descobrimos que esse "calor extremo" foi domado por pura engenharia: vácuo de alto grau, ânodo giratório a até 10.000 RPM e banho de óleo dielétrico. Mas a física impõe outro fenômeno fundamental no posicionamento: o Efeito Anódico (Efeito Heel). Devido à inclinação do disco metálico, o feixe de radiação sai mais intenso do lado do Catodo (-) e mais fraco do lado do Ânodo (+).
 
 É por isso que um bom técnico nunca posiciona o paciente de qualquer jeito: a regra de ouro do Efeito Heel manda colocar a parte mais espessa e densa da anatomia (como a base do quadril no fêmur ou o calcanhar no pé) sempre voltada para o Catodo (-). Entender a física por trás do console liberta o profissional de tabelas pré-programadas e garante imagens nítidas com a menor dose possível.
 
