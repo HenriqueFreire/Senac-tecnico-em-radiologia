@@ -11,9 +11,6 @@ image:
   alt: Projeção de aula no Senac contendo a tabela de espessuras anatômicas e formulações matemáticas de kV, mAs e tempo de exposição
 ---
 
-![Tabela de espessuras anatômicas e formulações matemáticas de kV e mAs](/assets/img/posts/uc1-calculos-operacionais-tabela-kv-mas.jpg)
-*Registro de aula prática na UC1: tabela referencial de espessuras anatômicas médias e equações de dimensionamento técnico.*
-
 Na radiologia médica, a qualidade do exame diagnóstico e a proteção do paciente contra doses desnecessárias dependem diretamente de uma competência técnica fundamental: **o domínio dos cálculos operacionais de exposição**. 
 
 Longe de ser uma atividade empírica de "tentativa e erro", a determinação dos fatores radiográficos é uma ciência física exata. Na aula do dia **19 de maio de 2026 da UC1** no Senac Campinas, estruturamos os pilares matemáticos que regem a seleção de Quilovoltagem ($kV$), Miliamperagem ($mA$), Tempo de Exposição ($t$) e Produto Corrente-Tempo ($mAs$).
@@ -27,8 +24,8 @@ O primeiro passo para qualquer cálculo de exposição em radiografia convencion
 ```mermaid
 flowchart LR
     A["1. Posicionamento do Paciente<br/>(Decúbito ou Ortostase)"] --> B["2. Medição com Espessômetro<br/>(No trajeto exato do Raio Central)"]
-    B --> C["3. Aplicação da Fórmula<br/><i>kV = (2 × e) + C</i>"]
-    C --> D["4. Definição do mAs e mA<br/><i>mAs = kV × CMR</i>"]
+    B --> C["3. Aplicação da Fórmula<br/>kV = (2 × e) + C"]
+    C --> D["4. Definição do mAs e mA<br/>mAs = kV × CMR"]
     D --> E["5. Programação no Console<br/>(Disparo Preciso)"]
 ```
 
@@ -53,20 +50,11 @@ Onde:
 
 ---
 
-### ⚙️ O que é a Constante do Aparelho ($C$) e Como Determiná-la?
+### ⚙️ O que é a Constante do Aparelho ($C$)?
 
-A constante $C$ representa o rendimento elétrico do tubo, as perdas no transformador de alta tensão e a presença ou ausência da grade antidifusora (*Bucky*):
+A constante $C$ representa o rendimento elétrico do tubo, as perdas no transformador de alta tensão e a influência da grade antidifusora (*Bucky*):
 
-* **Na Mesa / Bucky Mural (Com Grade Antidifusora):** A grade absorve parte da radiação primária junto com a dispersa. Por isso, a constante $C$ varia habitualmente entre **$25$ e $35$** (valor padrão didático de referência: **$C = 30$**).
-* **No Chassi Direto (Sem Grade / Extremidades):** Como não há absorção pela grade, a constante $C$ é menor, variando geralmente entre **$15$ e $20$** (valor de referência: **$C = 20$**).
-
-#### 🧮 Como Encontrar a Constante $C$ na Prática?
-Se um serviço de radiologia possui um equipamento cujas curvas técnicas não foram tabeladas, o técnico pode determinar a constante $C$ realizando uma radiografia padrão de teste com imagem perfeita em um paciente padrão, isolando a variável $C$:
-
-$$C = kV_{\text{ideal}} - (2 \times e)$$
-
-*Exemplo Prático:* Se um joelho de $18\text{ cm}$ de espessura no Bucky ficou com excelente contraste e densidade utilizando $66\text{ kV}$, a constante do aparelho é:
-$$C = 66 - (2 \times 18) = 66 - 36 = 30$$
+* **Na Mesa / Bucky Mural (Com Grade Antidifusora):** A grade absorve parte da radiação primária junto com a dispersa. Por isso, a constante $C$ varia habitualmente entre **$25$ e $40$** (valor padrão didático de referência: **$C = 30$**).
 
 ---
 
@@ -76,16 +64,16 @@ No dia a dia e nos cálculos teóricos estruturados nas aulas práticas, adotamo
 
 | Estrutura Anatômica | Espessura Média ($e$) | Projeção Típica | $kV$ Estimado ($C=30$ no Bucky) |
 | :--- | :---: | :---: | :---: |
-| **Mão** | $05\text{ cm}$ | PA / Oblíqua | $30\text{ kV}$ *(sem grade, $C=20$)* |
-| **Pé** | $08\text{ cm}$ | AP / Oblíqua | $36\text{ kV}$ *(sem grade, $C=20$)* |
-| **Antebraço** | $10\text{ cm}$ | AP / Perfil | $40\text{ kV}$ *(sem grade, $C=20$)* |
-| **Tornozelo** | $11\text{ cm}$ | AP / Perfil | $52\text{ kV}$ *(no Bucky)* |
-| **Cotovelo** | $12\text{ cm}$ | AP / Perfil | $54\text{ kV}$ *(no Bucky)* |
+| **Mão** | $05\text{ cm}$ | PA / Oblíqua | $30\text{ kV}$ *(sem grade)* |
+| **Pé** | $08\text{ cm}$ | AP / Oblíqua | $36\text{ kV}$ *(sem grade)* |
+| **Antebraço** | $10\text{ cm}$ | AP / Perfil | $40\text{ kV}$ *(sem grade)* |
+| **Tornozelo** | $11\text{ cm}$ | AP / Perfil | $52\text{ kV}$ *(sem grade)* |
+| **Cotovelo** | $12\text{ cm}$ | AP / Perfil | $54\text{ kV}$ *(sem grade)* |
 | **Coluna Cervical** | $13\text{ cm}$ | AP | $56\text{ kV}$ *(no Bucky)* |
 | **Ombro** | $16\text{ cm}$ | AP | $62\text{ kV}$ *(no Bucky)* |
-| **Perna** | $16\text{ cm}$ | AP / Perfil | $62\text{ kV}$ *(no Bucky)* |
+| **Perna** | $16\text{ cm}$ | AP / Perfil | $62\text{ kV}$ *(sem grade)* |
 | **Joelho** | $18\text{ cm}$ | AP / Perfil | $66\text{ kV}$ *(no Bucky)* |
-| **Tórax** | $18\text{ cm}$ | PA | $66\text{ kV}$ *(base $100\text{ cm}$)* |
+| **Tórax** | $18\text{ cm}$ | PA | $66\text{ kV}$ *(no Bucky, $C=30$, DFO = 100 cm)* |
 | **Coluna Dorsal (Torácica)** | $22\text{ cm}$ | AP | $74\text{ kV}$ *(no Bucky)* |
 | **Crânio** | $25\text{ cm}$ | AP / Perfil | $80\text{ kV}$ *(no Bucky)* |
 | **Abdômen** | $28\text{ cm}$ | AP | $86\text{ kV}$ *(no Bucky)* |
@@ -120,9 +108,9 @@ No console do aparelho de raios X, o técnico programa o $kV$, o $mA$ e o tempo 
 ```mermaid
 flowchart TD
     subgraph CorrentePorRegiao["Faixas de Corrente (mA) Recomendadas"]
-        R1["<b>Ossos e Extremidades</b><br/>50 mA a 150 mA<br/><i>(Foco Fino: alta resolução espacial)</i>"]
-        R2["<b>Abdômen e Pelve</b><br/>150 mA a 250 mA<br/><i>(Foco Grosso: equilíbrio térmico no anodo)</i>"]
-        R3["<b>Tórax e Pulmões</b><br/>300 mA a 400 mA<br/><i>(Foco Grosso + Tempo Ultracurto: congela movimento)</i>"]
+        R1["Ossos e Extremidades<br/>50 mA a 150 mA<br/>(Foco Fino — alta resolução espacial)"]
+        R2["Abdômen e Pelve<br/>150 mA a 250 mA<br/>(Foco Grosso — equilíbrio térmico no anodo)"]
+        R3["Tórax e Pulmões<br/>300 mA a 400 mA<br/>(Foco Grosso + Tempo Ultracurto — congela movimento)"]
     end
 ```
 
@@ -143,10 +131,10 @@ Vamos aplicar a metodologia em 3 casos práticos típicos de rotina hospitalar:
 ### 🧩 Caso 1: Radiografia de Joelho AP no Bucky ($e = 18\text{ cm}$, $C = 30$)
 1. **Cálculo da Tensão ($kV$):**
    $$kV = (2 \times e) + C = (2 \times 18) + 30 = 36 + 30 = 66\text{ kV}$$
-2. **Cálculo do $mAs$ ($CMR = 1,0$ para osso):**
-   $$mAs = kV \times CMR = 66 \times 1,0 \times 0,1^* = 6,6\text{ mAs} \approx 7\text{ mAs}$$
+2. **Cálculo do $mAs$ ($CMR = 1{,}0$ para osso):**
+   $$mAs = kV \times CMR = 66 \times 1{,}0 = 66\text{ mAs}$$
 3. **Seleção de Corrente e Tempo ($mA = 100\text{ mA}$ — Foco Fino):**
-   $$t = \frac{mAs}{mA} = \frac{7}{100} = 0,07\text{ segundos}$$
+   $$t = \frac{mAs}{mA} = \frac{66}{100} = 0{,}66\text{ segundos}$$
 
 ---
 
@@ -163,10 +151,10 @@ Vamos aplicar a metodologia em 3 casos práticos típicos de rotina hospitalar:
 ### 🧩 Caso 3: Radiografia de Coluna Lombar AP ($e = 30\text{ cm}$, $C = 30$)
 1. **Cálculo da Tensão ($kV$):**
    $$kV = (2 \times 30) + 30 = 60 + 30 = 90\text{ kV}$$
-2. **Cálculo do $mAs$ ($CMR = 1,0$ — Osso espesso/coluna):**
-   $$mAs = 90 \times 0,4^* = 36\text{ mAs}$$
+2. **Cálculo do $mAs$ ($CMR = 1{,}0$ — estrutura óssea espessa):**
+   $$mAs = kV \times CMR = 90 \times 1{,}0 = 90\text{ mAs}$$
 3. **Seleção de Corrente e Tempo ($mA = 200\text{ mA}$ — Foco Grosso):**
-   $$t = \frac{mAs}{mA} = \frac{36}{200} = 0,18\text{ segundos}$$
+   $$t = \frac{mAs}{mA} = \frac{90}{200} = 0{,}45\text{ segundos}$$
 
 ---
 
@@ -176,8 +164,16 @@ Vamos aplicar a metodologia em 3 casos práticos típicos de rotina hospitalar:
 | :---: | :--- | :--- |
 | **$kV$** | Penetrabilidade e Contraste Radiográfico | $kV = (2 \times e) + C$ |
 | **$mAs$** | Densidade Óptica e Quantidade de Fótons | $mAs = kV \times CMR$ ou tabelas institucionais |
-| **$mA$** | Taxa de emissão de elétrons e escolha do ponto focal | Baixo ($50-150\text{ mA}$) p/ extremidades; Alto ($300-400\text{ mA}$) p/ tórax |
+| **$mA$** | Taxa de emissão de elétrons e escolha do ponto focal | Baixo ($50\text{–}150\text{ mA}$) p/ extremidades; Alto ($300\text{–}400\text{ mA}$) p/ tórax |
 | **$t$** | Tempo de permanência do feixe ativo | $t = \frac{mAs}{mA}$ (sempre o menor possível para evitar borramento) |
+
+**Constantes de Miliamperagem Regional (CMR) por Tipo de Tecido:**
+
+| Tipo de Tecido / Região | $CMR$ | Justificativa |
+| :--- | :---: | :--- |
+| **Estruturas Ósseas** (extremidades, coluna, crânio) | **$1{,}0$** | Alta densidade mineral (cálcio) — máxima atenuação |
+| **Tecidos Moles / Órgãos** (abdômen, pelve) | **$0{,}8$** | Atenuação homogênea de partes moles viscerais |
+| **Pulmões / Tórax** | **$0{,}05$** | Parênquima aéreo de baixíssima densidade radiográfica |
 
 ---
 
@@ -188,3 +184,12 @@ Compreender a matemática por trás da radiação é o que separa um operador me
 Ao aplicar a equação $kV = 2e + C$ associada ao dimensionamento correto do $mAs$ e do tempo de exposição, garantimos imagens com excelente definição das trabéculas ósseas e interfaces de tecidos moles, respeitando rigorosamente o **Princípio ALARA** (*As Low As Reasonably Achievable*).
 
 No próximo artigo (**Cálculos Operacionais II**), abordaremos os **fatores de compensação de dose**: pacientes com osteoporose, gesso, variações biométricas, uso de cilindros de extensão e a aplicação da **Lei do Inverso do Quadrado da Distância**!
+
+---
+
+## 📚 Referências
+
+1. BONTRAGER, K. L.; LAMPIGNANO, J. P. **Tratado de Posicionamento Radiográfico e Correlação Anatômica**. 8. ed. Rio de Janeiro: Elsevier, 2015.
+2. BUSHONG, S. C. **Ciência Radiológica para Tecnólogos: Física, Biologia e Proteção**. 10. ed. Rio de Janeiro: Elsevier, 2013.
+3. BIASOLI, A. B. **Manual de Radiologia para Técnicos**. São Paulo: Atheneu, 2006.
+4. BRASIL. Ministério da Saúde / ANVISA. **Resolução RDC nº 611, de 9 de março de 2022**: Requisitos sanitários para os serviços de saúde que utilizam equipamentos emissores de radiação ionizante para fins diagnósticos e intervencionistas. Brasília: ANVISA, 2022.

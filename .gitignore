@@ -3,3 +3,5 @@ Imagens-Aleatorias
 .env
 blog-portfólio/.env
 blog/.env
+__pycache__/
+*.pyc
