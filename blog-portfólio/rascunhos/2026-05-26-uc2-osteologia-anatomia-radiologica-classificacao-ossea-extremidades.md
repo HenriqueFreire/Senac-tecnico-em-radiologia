@@ -5,6 +5,7 @@ categories: [UC2, Osteologia e Posicionamento]
 tags: [osteologia, anatomia-radiologica, classificacao-ossea, osso-longo, cartilagem-de-crescimento, fise, acidentes-anatomicos, membros-superiores, membros-inferiores, bontrager, senac]
 description: "Fundamentos de osteologia e anatomia radiológica para o técnico em radiologia: divisão do esqueleto (axial vs apendicular), histologia óssea, arquitetura macroscópica, osso infantil vs adulto (placa epifisária), classificação morfológica dos ossos e acidentes anatômicos essenciais de membros superiores e inferiores."
 mermaid: true
+math: true
 image:
   path: /assets/img/posts/uc2-osso-longo-estrutura-anatomica.jpg
   alt: Esquema anatômico da arquitetura macroscópica de um osso longo com epífises, metáfises, diáfise, periósteo e canal medular
