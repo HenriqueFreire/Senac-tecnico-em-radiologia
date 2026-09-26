@@ -11,9 +11,6 @@ image:
   alt: Tabela geral de compensações de fatores de exposição radiográfica e fórmulas de distância no Senac
 ---
 
-![Tabela geral de compensações de fatores de exposição radiográfica e fórmulas de distância](/assets/img/posts/uc1-tabela-geral-compensacoes-kvs.jpg)
-*Quadro didático apresentado na UC1: regras de compensação de kV por patologia, biotipo, imobilizações e distância focal.*
-
 No primeiro artigo sobre cálculos operacionais, vimos como determinar a base técnica ideal através da espessura anatômica ($e$) e da constante do aparelho ($C$) pela fórmula $kV = 2e + C$, além de dimensionar o produto $mAs = mA \times t$.
 
 Entretanto, na rotina hospitalar de urgência e emergência, o paciente real raramente se encaixa no padrão anatômico perfeito de livro. Pacientes chegam imobilizados com **gesso úmido ou seco**, idosos apresentam perda acentuada de densidade mineral óssea (**osteoporose**), e exames específicos (como o tórax) exigem **distâncias ampliadas para $1,80\text{ metro}$** para reduzir a magnificação cardíaca.
@@ -61,9 +58,9 @@ Quando o feixe precisa atravessar materiais externos antes de atingir a estrutur
 ```mermaid
 flowchart TD
     subgraph Imobilizacoes["Acréscimo de Tensão para Materiais Radiopacos"]
-        G1["<b>Gesso Seco (Consolidado)</b><br/>Aumentar de +8 kV a +10 kV"]
-        G2["<b>Gesso Úmido (Recém-aplicado)</b><br/>Aumentar de +10 kV a +12 kV<br/><i>(A água livre absorve muita radiação)</i>"]
-        G3["<b>Cilindro de Extensão / Cones</b><br/>Aumentar de +6 kV a +8 kV<br/><i>(Reduz a radiação dispersa no receptor)</i>"]
+        G1["Gesso Seco (Consolidado)<br/>Aumentar de +8 kV a +10 kV"]
+        G2["Gesso Úmido (Recém-aplicado)<br/>Aumentar de +10 kV a +12 kV<br/>(A água livre absorve muita radiação)"]
+        G3["Cilindro de Extensão / Cones<br/>Aumentar de +6 kV a +8 kV<br/>(Reduz a radiação dispersa no receptor)"]
     end
 ```
 
@@ -168,3 +165,13 @@ $$mAs_2 = 10 \times \left(\frac{200}{100}\right)^2 = 10 \times (2)^2 = 10 \times
 ## 💡 Conclusão
 
 A precisão técnica na radiologia é uma garantia de saúde e segurança para o paciente. Saber calcular as compensações adequadas para cada cenário clínico é a marca do profissional qualificado que evita a repetição desnecessária de exames, honrando o **Princípio ALARA** e as diretrizes da **RDC ANVISA nº 611/2022** e da **CNEN NN 3.01**.
+
+---
+
+## 📚 Referências
+
+1. BONTRAGER, K. L.; LAMPIGNANO, J. P. **Tratado de Posicionamento Radiográfico e Correlação Anatômica**. 8. ed. Rio de Janeiro: Elsevier, 2015.
+2. BUSHONG, S. C. **Ciência Radiológica para Tecnólogos: Física, Biologia e Proteção**. 10. ed. Rio de Janeiro: Elsevier, 2013.
+3. BIASOLI, A. B. **Manual de Radiologia para Técnicos**. São Paulo: Atheneu, 2006.
+4. BRASIL. Ministério da Saúde / ANVISA. **Resolução RDC nº 611, de 9 de março de 2022**: Requisitos sanitários para os serviços de saúde que utilizam equipamentos emissores de radiação ionizante para fins diagnósticos e intervencionistas. Brasília: ANVISA, 2022.
+5. BRASIL. Comissão Nacional de Energia Nuclear (CNEN). **Diretrizes Básicas de Proteção Radiológica — Norma CNEN NN 3.01**. Rio de Janeiro: CNEN, 2014.
