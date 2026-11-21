@@ -4,6 +4,8 @@ date: 2026-05-29 08:30:00 -0300
 categories: [UC1 - Preparo de Equipamentos e Acessórios, Ética e Humanização]
 tags: [humanizacao, comunicacao terapeutica, seguranca do paciente, dois identificadores, anamnese radiologica, etica profissional, conter, crtr, senac campinas]
 description: "Guia completo sobre a abordagem humanizada e ética no radiodiagnóstico: o protocolo dos dois identificadores, anamnese dirigida, manejo do medo da radiação, triagem de gestação e diretrizes do Código de Ética do CONTER."
+mermaid: true
+math: true
 image:
   path: /assets/img/posts/uc1-comunicacao-humanizacao-dois-identificadores.jpg
   alt: Atendimento humanizado e comunicação terapêutica entre técnica em radiologia e paciente
@@ -12,9 +14,6 @@ image:
 A excelência de um serviço de radiologia e diagnóstico por imagem não é medida apenas pela resolução espacial dos detectores digitais ou pela precisão milimétrica do feixe de radiação. O ponto de partida de qualquer procedimento bem-sucedido reside na **interação humana** entre o profissional das técnicas radiológicas e o paciente.
 
 Na **aula do dia 29 de maio de 2026 da UC1** no Senac Campinas, estruturamos os pilares da **Comunicação Terapêutica, Segurança do Paciente, Protocolos de Identificação Inequívoca e Ética Profissional** no ambiente hospitalar e ambulatorial.
-
-![Atendimento humanizado e comunicação na radiologia](/assets/img/posts/uc1-comunicacao-humanizacao-dois-identificadores.jpg)
-*Acolhimento empático, conferência ativa de identificação e anamnese dirigida na sala de comando do radiodiagnóstico.*
 
 ---
 
