@@ -55,7 +55,7 @@ No ambiente de urgência ortopédica, o técnico em radiologia ouvirá constante
 * **A Avaliação Radiológica no AP de Pé:**
   > 📐 **Critério de Alinhamento de Lisfranc:** Na radiografia em projeção AP, a **borda medial da base do 2º metatarso** deve estar em alinhamento anatômico rigoroso e perfeitamente contínuo com a **borda medial do cuneiforme intermédio (2º cuneiforme)**. Na incidência oblíqua a 30°, a borda medial do 3º metatarso deve alinhar com o 3º cuneiforme, e a borda medial do 4º metatarso com o cuboide. Um desvio ou diástase superior a $2\text{ mm}$ indica **Fratura-Luxação de Lisfranc** — emergência cirúrgica que, se não identificada, resulta em colapso do arco plantar e dor crônica incapacitante.
 
-### 2.2. Linha de Chopart (Articulação Tarsotransversa / Mediocárpica do Tarso)
+### 2.2. Linha de Chopart (Articulação Transversa do Tarso / Médio-Társica)
 * **Definição:** Separa o **Retropé** (tálus e calcâneo) do **Mediopé** (navicular e cuboide).
 * **Composição:** Formada pela junção contínua de duas articulações em formato aproximado de "S" itálico:
   1. *Articulação Talonavicular* (medial).
@@ -99,7 +99,7 @@ graph TD
 | **Grade Antidifusora** | **Sem grade** (exame no tampo da mesa) | **Sem grade** (tampo da mesa) |
 | **Posicionamento do Paciente** | Decúbito dorsal ou sentado na mesa; joelho flexionado com a **face plantar apoiada uniformemente** sobre o detector. | A partir do AP, rotacionar o pé e a perna medialmente até a planta formar **$30^\circ\text{ a }40^\circ$** com o detector. |
 | **Raio Central ($RC$)** | **Angulado $10^\circ$ posteriormente (em direção ao calcanhar)**, incidindo na **base do 3º metatarso**. | **Perpendicular** ao detector de imagem, incidindo na **base do 3º metatarso**. |
-| **Distância Foco-Filme ($dFoFi$)** | $100\text{ cm}$ | $100\text{ cm}$ |
+| **Distância Foco-Receptor ($DFR$)** | $100\text{ cm}$ | $100\text{ cm}$ |
 
 #### Por que o AP de Pé exige angulação de 10° Posterior (em direção ao calcanhar)?
 Muitos iniciantes erram ao incidir o raio perpendicularmente no AP de pé. O arco plantar longitudinal confere uma declividade natural às bases dos metatarsos em relação ao calcanhar. Uma inclinação de $10^\circ$ posterior (em direção ao calcanhar) faz com que o feixe de raios X penetre **rigorosamente paralelo** às articulações tarsometatársicas (Lisfranc) e metatarsofalângicas, abrindo os espaços articulares no filme e eliminando a distorção geométrica por ampliação das falanges distais.
@@ -114,7 +114,7 @@ A rotação interna de $30^\circ$ projeta as articulações intertársicas livre
 
 ## 🛡️ 5. Proteção Radiológica e Parâmetros ALARA em Extremidades
 
-Embora o exame de extremidades distais envolva uma dose efetiva muito reduzida em comparação ao tórax ou à coluna ($\approx 0{,}001\text{ mSv}$ por incidência), o respeito absoluto às normas da **ANVISA RDC 611** e **CNEN-NN-3.01** é o selo de responsabilidade do profissional:
+Embora o exame de extremidades distais envolva uma dose efetiva muito reduzida em comparação ao tórax ou à coluna ($\approx 0{,}001\text{ mSv}$ por incidência), o respeito absoluto às diretrizes da **RDC ANVISA nº 611/2022** e da norma **CNEN NN 3.01** é o selo de responsabilidade do profissional:
 
 1. **Colimação Quádrupla Estrita:** Ajustar as lâminas do colimador rigorosamente aos limites anatômicos do pé. A colimação reduz drasticamente a radiação espalhada por efeito Compton, o que não apenas protege a tireoide e as gônadas do paciente sentado à mesa, mas também **aumenta significativamente o contraste das trabéculas ósseas** na imagem final.
 2. **Evitar Repetições por Falha de Instrução:** Explicar ao paciente em linguagem clara e acessível a importância de não mover o pé e a perna no momento do disparo. Cada repetição por artefato de movimento dobra desnecessariamente a dose do exame.
