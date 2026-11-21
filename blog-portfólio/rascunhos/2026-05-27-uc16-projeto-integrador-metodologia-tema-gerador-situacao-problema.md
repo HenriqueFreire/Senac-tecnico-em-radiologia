@@ -4,6 +4,8 @@ date: 2026-05-27 08:30:00 -0300
 categories: [UC16 - Projeto Integrador, Metodologia e Pesquisa Aplicada]
 tags: [projeto integrador, uc16, tema gerador, situacao problema, protecao radiologica, novas tecnologias, inovacao em saude, senac campinas, crtr]
 description: "Guia completo sobre a metodologia do Projeto Integrador no Senac: a escolha do tema gerador (Proteção Radiológica vs Novas Tecnologias), o método de delimitação da situação-problema e a construção de soluções profissionais na radiologia médica."
+mermaid: true
+math: true
 image:
   path: /assets/img/posts/uc16-tema-gerador-metodologia.jpg
   alt: Esquema metodológico do tema gerador e etapas do Projeto Integrador no Senac
@@ -11,14 +13,14 @@ image:
 
 A formação técnica de excelência em radiologia diagnóstica vai muito além de saber operar consoles e posicionar pacientes sobre a mesa de exames. O mercado hospitalar contemporâneo exige profissionais capazes de **identificar problemas complexos na rotina de trabalho, investigar causas-raiz, aplicar normas regulamentadoras e propor soluções técnicas inovadoras e viáveis**.
 
-No Senac Campinas, essa competência estratégica é desenvolvida na **Unidade Curricular 16 (UC 16 — Projeto Integrador)**. Iniciada nos encontros de **27 de maio de 2026** e **24 de junho de 2026**, a UC 16 funciona como a espinha dorsal interdisciplinar que conecta os saberes de física das radiações (UC1/UC6), controle de qualidade, anatomia e técnicas radiográficas (UC2).
+No Senac Campinas, parte dessa competência estratégica é desenvolvida na **Unidade Curricular 16 (UC 16 — Projeto Integrador)**. Realizada em encontros mensais e iniciada em **27 de maio de 2026**, a UC 16 funciona como a espinha dorsal interdisciplinar que conecta todos os saberes da grade curricular ao longo do curso.
 
 ![Metodologia do Tema Gerador no Senac](/assets/img/posts/uc16-tema-gerador-metodologia.jpg)
 *Esquema da metodologia do Tema Gerador no Senac: problematização da realidade para construção de soluções técnicas.*
 
 ---
 
-## 🎯 1. A Metodologia do Tema Gerador: Da Teoria à Prática Hospitalar
+## 🎯 1. A Metodologia do Tema Gerador: Da Teoria à Prática
 
 Fundamentado na pedagogia da autonomia e na problematização da realidade (Paulo Freire), o **Tema Gerador** no Senac não é um trabalho acadêmico meramente teórico ou compilatório de internet. Ele é um desafio real da prática profissional que provoca novas investigações e planos de ação:
 
@@ -26,7 +28,7 @@ Fundamentado na pedagogia da autonomia e na problematização da realidade (Paul
 flowchart TD
     subgraph CicloDoPI ["O Ciclo Metodológico do Projeto Integrador (UC 16)"]
         A["1. Problematização<br/>• Escolha do Tema Gerador<br/>• Diagnóstico de cenários reais<br/>• Definição da Situação-Problema"]
-        B["2. Desenvolvimento<br/>• Levantamento bibliográfico (Bontrager, Bushong, RDC 611, CNEN)<br/>• Coleta de dados de campo<br/>• Elaboração do Plano de Ação e Protótipo da Solução"]
+        B["2. Desenvolvimento<br/>• Levantamento das possíveis causas<br/>• Coleta de dados de campo<br/>• Elaboração do Plano de Ação e Protótipo da Solução"]
         C["3. Síntese e Validação<br/>• Análise crítica dos resultados<br/>• Apresentação do produto/solução<br/>• Banca de validação profissional"]
     end
     A --> B --> C
@@ -36,7 +38,7 @@ flowchart TD
 
 ---
 
-## 🔬 2. Os Dois Grandes Eixos Temáticos da Radiologia
+## 🔬 2. Os Dois Grandes Eixos Temáticos Apresentados para a Área da Radiologia
 
 Nos encontros de orientação modular, foram estruturadas **duas propostas centrais de temas geradores**, refletindo os maiores desafios do diagnóstico por imagem atual:
 
@@ -49,7 +51,7 @@ flowchart LR
     A --> C["Proposta 2: A Influência das Novas Tecnologias no Dia a Dia do Técnico<br/>• Transição da Radiografia Computadorizada (CR) para Direta (DR)<br/>• Inteligência Artificial no pré/pós-processamento e triagem de urgência<br/>• O fenômeno do 'Dose Creep' em detectores digitais<br/>• Redes PACS/DICOM e telerradiologia hospitalar"]
 ```
 
-### Detalhamento dos Eixos:
+### Detalhamento dos Eixos (Exemplos Hipotéticos):
 1. **Eixo 1 — Proteção Radiológica e Biossegurança**:
    * Foco na segurança do paciente, dos trabalhadores da saúde (IOEs) e do público geral.
    * Investigação de lacunas no cumprimento da **RDC ANVISA nº 611/2022**, falhas de inspeção em aventais de chumbo, ausência de dosimetria adequada em centros cirúrgicos e falta de protocolos de dose pediátrica.
@@ -96,7 +98,7 @@ A aprovação na **UC 16** e a validação das competências profissionais obede
 
 ---
 
-## 💡 Conclusão e Posicionamento Profissional (Road to CRTR)
+## 💡 Conclusão e Posicionamento Profissional
 
 O **Projeto Integrador (UC 16)** representa a maturidade do futuro técnico em radiologia. Ele comprova perante os hospitais, clínicas e o **Conselho Regional de Técnicos em Radiologia (CRTR)** que o profissional não é apenas um executor técnico de ordens médicas, mas um **agente ativo de biossegurança, controle de qualidade e inovação em saúde**.
 
