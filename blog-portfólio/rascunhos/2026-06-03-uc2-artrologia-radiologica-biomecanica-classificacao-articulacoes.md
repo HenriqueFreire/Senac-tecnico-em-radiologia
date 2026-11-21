@@ -12,7 +12,7 @@ image:
 
 Na prática do diagnóstico por imagem, o técnico em radiologia não radiografa apenas estruturas ósseas rígidas e isoladas; ele documenta, fundamentalmente, as **unidades funcionais articulares**. Nas aulas práticas e teóricas da Unidade Curricular 2 (**UC2 — Realizar exames radiológicos em membros inferiores e membros superiores**) no laboratório do Senac, a transição entre o estudo puramente osteológico e a execução dos exames de extremidades exige um domínio sólido da **Artrologia** e da **Biomecânica**.
 
-Compreender a morfologia e a dinâmica de cada tipo de juntura é a competência que separa o operador que apenas aperta botões do profissional de radiologia de alta performance. É esse conhecimento que determina a angulação milimétrica do Raio Central ($RC$) para abrir um espaço articular sem distorções, identifica os sinais indiretos cruciais de um derrame articular traumático e previne erros comuns de posicionamento que podem mascarar subluxações, artroses e fraturas periarticulares.
+Compreender a morfologia e a dinâmica de cada tipo de juntura é a competência que separa o operador que "apenas aperta botões" do profissional de radiologia altamente capacitado. É esse conhecimento que determina a angulação milimétrica do Raio Central ($RC$) para abrir um espaço articular sem distorções, identifica os sinais indiretos cruciais de um derrame articular traumático e previne erros comuns de posicionamento que podem mascarar subluxações, artroses e fraturas periarticulares.
 
 ---
 
@@ -103,7 +103,7 @@ Unidas por cartilagem hialina pura. A maioria possui caráter transitório duran
 #### B. Sínfises (Articulações Cartilagíneas Secundárias)
 As superfícies articulares ósseas são recobertas por uma delgada camada de cartilagem hialina e conectadas firmemente por um bloco volumoso e fibroelástico de **fibrocartilagem**:
 * **Sínfise Púbica:** Localizada na união anterior dos dois ossos do quadril. Suporta imensa tensão de cisalhamento durante a marcha e adapta-se na gestação sob influxo do hormônio relaxina.
-* **Articulações Intervertebrais (Discos Intervertebrais):** Dispostos entre os corpos vertebrais adjacentes de $C2$ até o sacro. Cada disco consiste em um **anel fibroso** periférico (camadas concêntricas de fibrocartilagem resistente) e um **núcleo pulposo** central (massa gelatinosa rica em água e glicosaminoglicanos que atua como pistão hidráulico amortecedor).
+* **Articulações Intervertebrais (Discos Intervertebrais):** Dispostos entre os corpos vertebrais adjacentes do espaço $C2\text{--}C3$ até $L5\text{--}S1$ (lembrando que não existe disco entre $C1$ e $C2$, pois o Atlas é desprovido de corpo vertebral). Cada disco consiste em um **anel fibroso** periférico (camadas concêntricas de fibrocartilagem resistente) e um **núcleo pulposo** central (massa gelatinosa rica em água e glicosaminoglicanos que atua como pistão hidráulico amortecedor).
 
 > 🚨 **Correlação Clínica — Degeneração Discal e Hérnia de Disco:** Conforme demonstrado nas aulas práticas de anatomia e radiologia da coluna, o envelhecimento e o trauma mecânico causam desidratação do núcleo pulposo e fissuras concêntricas no anel fibroso. No exame radiográfico da coluna (AP e Perfil), a repercussão visual direta é o **pinçamento do espaço intervertebral**, associado à esclerose óssea reativa nos platôs vertebrais e osteófitos marginais (*"bicos de papagaio"*). Caso o anel rompa completamente, ocorre a **extrusão discal (hérnia de disco)** posterolateral em direção ao canal vertebral e forames de conjugação, comprimindo raízes nervosas. Embora a hérnia discal direta de partes moles exija **Ressonância Magnética (RM)** para caracterização tecidual, a radiografia convencional permanece como triagem biomecânica de primeira linha.
 
@@ -160,8 +160,8 @@ graph TD
 
 | Tipo Morfológico | Eixos / Graus | Superfícies Anatômicas de Encaixe | Movimentos Permitidos | Exemplos Anatômicos (UC2) | Relevância no Posicionamento Radiográfico |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **Gínglimo** *(Dobradiça)* | **Uniaxial** *(1 eixo transversal)* | Superfície convexa cilíndrica articulando-se em concavidade côncava em calha. | Flexão e Extensão. | Articulação úmero-ulnar (Cotovelo), Articulações Interfalângicas da mão e do pé. | Exige alinhamento ortogonal rigoroso no perfil a 90°. Qualquer obliquidade fecha o espaço gínglimo no filme. |
-| **Trocóide** *(Pivô)* | **Uniaxial** *(1 eixo longitudinal)* | Processo ósseo arredondado/cônico girando dentro de um anel osteofibroso. | Rotação (Medial e Lateral / Supinação e Pronação). | Articulação Rádio-Ulnar Proximal e Distal; Articulação Atlantoaxial ($C1-C2$). | No antebraço, a pronação cruza o rádio sobre a ulna; por isso o AP exige **mão supinada**. |
+| **Gínglimo** *(Dobradiça)* | **Uniaxial** *(1 eixo transversal)* | Superfície convexa cilíndrica articulando-se em uma concavidade em calha. | Flexão e Extensão. | Articulação úmero-ulnar (Cotovelo), Articulações Interfalângicas da mão e do pé. | Exige alinhamento ortogonal rigoroso no perfil a 90°. Qualquer obliquidade fecha o espaço gínglimo no filme. |
+| **Trocóide** *(Pivô)* | **Uniaxial** *(1 eixo longitudinal)* | Processo ósseo arredondado/cônico girando dentro de um anel osteofibroso. | Rotação (Medial e Lateral / Supinação e Pronação). | Articulação Rádio-Ulnar Proximal e Distal; Articulação Atlantoaxial Mediana ($C1\text{--}C2$, dente do áxis). | No antebraço, a pronação cruza o rádio sobre a ulna; por isso o AP exige **mão supinada**. |
 | **Condilar** *(Elipsóide)* | **Biaxial** *(2 eixos ortogonais)* | Côndilo oval convexo alojando-se em uma cavidade elíptica côncava receptora. | Flexão, Extensão, Abdução, Adução e Circundução restrita. | Articulação Radiocárpica (Punho), Metacarpofalângicas (2º ao 5º dedos), Articulação Femorotibial (Bicondilar do Joelho). | No punho e joelho, desvios e inclinações do feixe abrem seletivamente o espaço condilar sem sobreposição de margens. |
 | **Selar** *(Encaixe Recíproco)* | **Biaxial** *(2 eixos mutuamente côncavos e convexos)* | Superfície em formato de sela de montaria encaixada reciprocamente na outra. | Flexão, Extensão, Abdução, Adução e Oponência. | Articulação Carpometacárpica do Polegar (Trapézio-1º MC); Articulação Esternoclavicular. | Base da preensão humana. Incidência de Robert (AP verdadeiro do polegar) e rotinas de estresse. |
 | **Esferóide** *(Enartrose)* | **Poliaxial** *(3 eixos espaciais)* | Cabeça esférica convexa articulando-se em receptáculo esferoidal côncavo. | Todos os movimentos: Flexão, Extensão, Abdução, Adução, Rotações e Circundução ampla. | Articulação Glenoumeral (Ombro) e Articulação Coxofemoral (Quadril). | Máxima mobilidade e menor estabilidade óssea intrínseca. Propenso a luxações (luxação glenoumeral anterior/posterior). |
@@ -174,7 +174,7 @@ graph TD
 ### 5.1. O Sinal do Derrame Articular e os Coxins Gordurosos (*Fat Pad Signs*)
 Em condições de normalidade, a cavidade sinovial contém menos de $3\text{ a }5\text{ mL}$ de líquido sinovial fisiológico em grandes articulações como o joelho. No entanto, em episódios inflamatórios (artrite), infecciosos (artrite séptica) ou traumáticos com ruptura óssea ou ligamentar (**hemartrose**), o volume de líquido expande bruscamente:
 
-* **Sinal da Vela / Coxim Gorduroso no Cotovelo:** Na incidência em perfil estrito a 90° do cotovelo, a distensão da cápsula pelo derrame empurra as camadas de gordura periarticular normais para fora da fossa do olécrano e da fossa coronoide. O coxim gorduroso posterior (normalmente invisível no perfil) torna-se visível como uma linha radiotransparente convexa projetada posteriormente. O coxim anterior eleva-se, lembrando a vela desfraldada de um barco (*sail sign*). Para o médico radiologista e ortopedista, esse sinal indireto em uma criança com trauma indica quase com certeza uma **fratura supracondiliana oculta**.
+* **Sinal da Vela / Coxim Gorduroso no Cotovelo:** Na incidência em perfil estrito a 90° do cotovelo, a distensão da cápsula pelo derrame empurra as camadas de gordura periarticular normais para fora da fossa do olécrano e da fossa coronoide. O coxim gorduroso posterior (normalmente invisível no perfil) torna-se visível como uma linha radiotransparente convexa projetada posteriormente. O coxim anterior eleva-se, lembrando a vela desfraldada de um barco (*sail sign*). Para a equipe médica, esse sinal indireto em crianças com trauma recente sugere fortemente uma **fratura supracondiliana oculta do úmero**, enquanto no adulto é o sinal cardinal clássico de uma **fratura oculta da cabeça do rádio**.
 * **Derrame no Joelho:** Na radiografia em perfil com feixe horizontal (*cross-table*), é possível demonstrar o nível líquido-gordura (**lipo-hemartrose**), onde a gordura medular extravasada de uma fratura intra-articular do fêmur ou tíbia flutua sobre a camada de sangue mais denso no recesso suprapatelar.
 
 ### 5.2. A Degeneração Articular: Da Cartilagem ao Osso Subcondral (Artrose)
@@ -194,8 +194,8 @@ Para que uma articulação seja corretamente diagnosticada na radiografia conven
 
 ### 1. Tangência e Perpendicularidade do Raio Central ($RC$)
 O feixe primário de raios X deve penetrar **rigorosamente paralelo** às superfícies articulares e perpendicular ao receptor de imagem. Se o feixe estiver angulado em relação à fenda articular, a borda óssea anterior ou posterior se sobrepõe ao espaço articular, forjando um falso diagnóstico de pinçamento:
-* No **AP de Pé**, o feixe deve ter $10^\circ$ de inclinação podálica em direção ao calcanhar para coincidir exatamente com a curvatura e inclinação anatômica das articulações tarsometatársicas (Linha de Lisfranc).
-* No **AP de Joelho**, o raio central pode necessitar de $3^\circ$ a $5^\circ$ de inclinação cefálica ou podálica a depender da espessura das espinhas ilíacas ântero-superiores (EIAS) do paciente para abrir perfeitamente a interlinha femorotibial.
+* No **AP de Pé**, o feixe deve ter **$10^\circ$ de inclinação posterior (em direção ao calcanhar)** — incidindo na base do terceiro metatarso — para coincidir exatamente com a curvatura anatômica do arco plantar e abrir os espaços articulares tarsometatársicos (Linha de Lisfranc).
+* No **AP de Joelho**, a angulação do raio central depende da **distância da EIAS (espinha ilíaca ântero-superior) ao tampo da mesa** para alinhar o feixe paralelamente ao platô tibial: pacientes com pelve rasa ($< 19\text{ cm}$) exigem $3^\circ \text{ a } 5^\circ$ caudal (podálico); pacientes médios ($19 \text{ a } 24\text{ cm}$) utilizam feixe perpendicular ($0^\circ$); e pacientes com pelve espessa ($> 24\text{ cm}$) demandam $3^\circ \text{ a } 5^\circ$ cefálico.
 
 ### 2. A Regra de Ouro da Ortopedia: Duas Projeções Ortogonais a 90°
 Uma única projeção radiográfica jamais é suficiente para avaliar a estabilidade articular. Como o exame é a projeção bidimensional de uma estrutura tridimensional, uma luxação ou desalinhamento articular pode passar despercebida no AP se o osso deslocar-se estritamente no plano ântero-posterior, revelando-se de forma gritante apenas no Perfil ortogonal.
@@ -205,7 +205,7 @@ O ajuste correto da técnica radiográfica ($kV$ e $mAs$) em estudos articulares
 
 $$kV = 2e + C$$
 
-Onde $e$ é a espessura em centímetros aferida com espessômetro articular e $C$ a constante do aparelho. A colimação colimada estrita sobre a articulação estudada é obrigatória: reduz a radiação espalhada (efeito Compton), aprimora o contraste articular e poupa a dose do paciente conforme a **Portaria ANVISA / RDC 611** e **CNEN-NN-3.01**.
+Onde $e$ é a espessura em centímetros aferida com espessômetro articular e $C$ a constante do aparelho. A colimação estrita sobre a articulação estudada é obrigatória: reduz a radiação espalhada (efeito Compton), aprimora o contraste articular e poupa a dose do paciente conforme as diretrizes da **RDC ANVISA nº 611/2022** e da norma **CNEN NN 3.01**.
 
 ---
 
@@ -215,28 +215,3 @@ O estudo da Artrologia na UC2 fecha o ciclo de fundamentação anatômica das ex
 
 Nas próximas aulas e postagens, aplicaremos diretamente essa mecânica articular nas primeiras rotinas de membros inferiores: o estudo radiográfico do **Antepé, Pododáctilos e as complexas linhas de articulação de Lisfranc e Chopart**.
 
----
-
-## 📱 Conteúdo para Compartilhamento no LinkedIn
-
-Abaixo, a cópia pronta para publicação no LinkedIn, desenvolvida para demonstrar autoridade técnica, domínio de física médica e postura profissional de diagnóstico:
-
----
-
-**Você sabe por que o "espaço articular" é transparente no Raio X? 🦴⚡**
-
-Muitas pessoas acreditam que a radiografia convencional mostra apenas o esqueleto rígido. Mas, para um Técnico em Radiologia, o que **NÃO** aparece com densidade óssea é frequentemente o ponto mais decisivo do diagnóstico.
-
-Durante nossas imersões na UC2 (Membros Inferiores e Superiores) no Senac, aprofundamos a **Artrologia e a Biomecânica Radiológica** — e há detalhes fundamentais que transformam a prática do laboratório ao pronto-socorro:
-
-1️⃣ **O Paradoxo da Cartilagem Hialina:** A cartilagem que recobre as superfícies ósseas tem número atômico efetivo próximo ao da água ($Z \approx 7{,}4$), enquanto o osso mineralizado possui hidroxiapatita rica em cálcio ($Z \approx 13{,}8$). Por ter baixa densidade óptica, a cartilagem é totalmente radiotransparente. Aquela fenda escura que vemos entre dois ossos não é um vazio: é a espessura combinada das cartilagens em pleno contato funcional.
-
-2️⃣ **Os Sinais Ocultos do Derrame Articular:** Em traumas agudos, o sangramento intra-articular (hemartrose) ou acúmulo sinovial expande a cápsula. O técnico atento identifica o deslocamento dos coxins adiposos periarticulares (como o famoso *"Sinal da Vela / Fat Pad Sign"* no perfil do cotovelo a 90°), antecipando ao médico ortopedista a presença de microfraturas trabeculares invisíveis à primeira vista.
-
-3️⃣ **A Física do Raio Central Tangencial:** Se o feixe de raios X não incidir rigorosamente paralelo à linha articular (como os 10° podálicos no AP de pé para acompanhar a Linha de Lisfranc), as bordas corticais se sobrepõem e criam a falsa ilusão de pinçamento articular (artrose).
-
-Radiologia com rigor técnico não é apenas apertar botões; é entender a anatomia, a geometria do feixe e a biomecânica articular para entregar imagens que salvam vidas e orientam condutas cirúrgicas precisas.
-
-Qual é a articulação que você considera mais desafiadora de radiografar no dia a dia? Vamos trocar experiências nos comentários! 👇
-
-#Radiologia #TecnicoEmRadiologia #Artrologia #Biomecanica #DiagnosticoPorImagem #AnatomiaHumana #PosicionamentoRadiologico #Senac #Saude
