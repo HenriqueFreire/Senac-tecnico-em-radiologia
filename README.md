@@ -10,10 +10,12 @@ Este repositório foi desenvolvido para organizar e armazenar os materiais de es
 2. [Unidades Curriculares (UCs)](#-unidades-curriculares-ucs)
    - [UC 1 - Introdução, Higienização e Posicionamento Básico](#uc-1)
    - [UC 2 - Anatomia Radiológica e Posicionamento de Extremidades](#uc-2)
+   - [UC 3 - Tórax, Abdômen e Coluna Vertebral](#uc-3)
    - [UC 6 - Unidade Curricular 6](#uc-6)
 3. [🧭 Reconstrução de Aulas & Cronogramas](./reconstrucao)
    - [Cronograma e Reconstrução UC 1](./reconstrucao/UC1/cronograma.md)
    - [Cronograma e Reconstrução UC 2](./reconstrucao/UC2/cronograma.md)
+   - [Cronograma e Reconstrução UC 3](./reconstrucao/UC3/cronograma.md)
    - [Cronograma e Reconstrução UC 6](./reconstrucao/UC6/cronograma.md)
 4. [📜 Documentos e Normas Regulatórias](./Documentos-e-Normas)
 5. [Projeto Integrador](#-projeto-integrador)
@@ -48,6 +50,12 @@ Foco em anatomia humana descritiva e topográfica aplicada às incidências radi
 *   **[Membros Inferiores (MMII)](./UC2/MMII):** Posicionamentos e anatomia do quadril, fêmur, joelho, perna, tornozelo e pé.
 *   **[Membros Superiores (MMSS)](./UC2/MMSS):** Posicionamentos e anatomia do ombro, braço, cotovelo, antebraço, punho e mão.
 
+### [UC 3](./UC3)
+Exames radiológicos do tronco: tórax, cavidade abdominal e coluna vertebral.
+*   **[Tórax](./UC3/Torax):** Rotinas básicas (PA e Perfil), incidências especiais (Ápico-Lordótica, Hjelm-Laquerre), gradil costal e esterno.
+*   **[Abdômen](./UC3/Abdomen):** Abdômen simples, rotina de abdômen agudo (três posições) e decúbitos com raio horizontal.
+*   **[Coluna Vertebral](./UC3/Coluna):** Segmentos cervical, torácico, lombar, sacro e cóccix, incidências oblíquas e dinâmicas.
+
 ### [UC 6](./UC6)
 *   **[Aulas e Registros](./UC6/2026-06-22):** Conteúdo prático e teórico relacionado à Unidade Curricular 6.
 
@@ -57,6 +65,7 @@ Foco em anatomia humana descritiva e topográfica aplicada às incidências radi
 Espaço dedicado à reconstrução técnica minuciosa aula a aula para elaboração dos artigos do Blog e LinkedIn.
 *   **[UC 1 — Cronograma e Reconstrução de Aulas](./reconstrucao/UC1/cronograma.md):** Mapeamento dos 27 encontros (108h), docentes, acervo fotográfico e status dos posts.
 *   **[UC 2 — Cronograma e Reconstrução de Aulas](./reconstrucao/UC2/cronograma.md):** Mapeamento dos 51 encontros (204h), posicionamentos de membros superiores e inferiores, osteologia e acervo.
+*   **[UC 3 — Cronograma e Reconstrução de Aulas](./reconstrucao/UC3/cronograma.md):** Mapeamento dos 50 encontros (204h), tórax, abdômen e coluna vertebral (out/2026 a fev/2027).
 *   **[UC 6 — Cronograma e Reconstrução de Aulas](./reconstrucao/UC6/cronograma.md):** Mapeamento dos encontros (60h), supervisão de equipamentos, controle de qualidade e radioproteção.
 *   **[UC 16 — Cronograma e Reconstrução (Projeto Integrador)](./reconstrucao/UC16/cronograma.md):** Mapeamento das etapas modulares, pesquisa, orientação docente e apresentações.
 
@@ -82,6 +91,7 @@ Espaço reservado para o planejamento, pesquisa e desenvolvimento do Projeto Int
 ## 🚌 [Visitas Técnicas & Eventos](#-visitas-técnicas--eventos)
 *   **[Visita Técnica à Unicamp](./Visita-a-Unicamp):** Registros e imagens da visita acadêmica à Universidade Estadual de Campinas (UNICAMP), com foco em vivência prática e equipamentos hospitalares/de pesquisa.
 *   **[Campinas Innovation Week (CIW 2026)](./Visita-ao-CIW-2026):** Registros e observações técnicas da visita ao CIW 2026 (biomanufatura, impressão 3D médica de peças anatômicas a partir de tomografia, absorção por dois fótons e robótica médica).
+*   **[V Congresso de Técnicas Radiológicas do Senac SP (V CTRSSP 2026)](./Congresso-V-CTRSSP-Senac-2026):** Registros e destaques do V CTRSSP (palestras magnas de acolhimento humanizado, oficinas com estação Siemens Healthineers de Escore de Cálcio Coronariano em TC e mostra científica de protótipos em radioproteção como o SARI).
 
 ---
 
