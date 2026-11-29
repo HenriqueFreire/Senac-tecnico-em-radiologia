@@ -143,7 +143,7 @@ O exame radiográfico da perna parece direto, mas possui dois desafios geométri
 | **AP de Perna** | Paciente em decúbito dorsal; perna estendida; rotação medial suave do membro até que os maléolos fiquem equidistantes do filme (linha intermaleolar paralela). | Perpendicular, incidindo no ponto médio da diáfise da perna. | $35 \times 43\text{ cm}$ (longitudinal ou diagonal) | Inclusão OBRIGATÓRIA de ambas as articulações (joelho e tornozelo); côndilos tibiais e fíbula sem sobreposição excessiva proximal; platô tibial visível. |
 | **Perfil de Perna** | Paciente em decúbito lateral sobre o lado afetado; joelho ligeiramente fletido; patela perpendicular à mesa; tornozelo em perfil estrito a $90^\circ$. | Perpendicular, incidindo no ponto médio da diáfise da perna. | $35 \times 43\text{ cm}$ (longitudinal ou diagonal) | Ambas as articulações incluídas; sobreposição da fíbula posterior à tíbia em sua porção média; tuberosidade anterior da tíbia de perfil. |
 
-### 4.1. O Truque da Diagonal no Chassi $35     imes 43    ext{ cm}$
+### 4.1. O Truque da Diagonal no Chassi $35 \times 43\text{ cm}$
 Em pacientes adultos de estatura média a alta, o comprimento somado da perna (desde os côndilos femorais até a planta do calcâneo) ultrapassa os $43\text{ cm}$ do limite longitudinal do maior chassi padrão.
 * **Solução Geométrica:** Rotaciona-se o chassi em **$45^\circ$ (disposição em diagonal)** sob a perna.
 * **Ganho Espacial:** Pelo Teorema de Pitágoras ($h = \sqrt{35^2 + 43^2} \approx 55{,}4\text{ cm}$), a linha diagonal oferece mais de **$55\text{ cm}$ de campo útil**, permitindo acomodar confortavelmente o joelho e o tornozelo na mesma exposição sem recorrer a dois disparos separados.
