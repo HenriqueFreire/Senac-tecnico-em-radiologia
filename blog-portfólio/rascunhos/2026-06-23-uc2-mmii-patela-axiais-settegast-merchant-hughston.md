@@ -40,7 +40,7 @@ flowchart TD
 ```
 
 ### 1.1. As Facetas Articulares e o Encaixe Troclear
-A face articular posterior da patela é revestida pela camada de cartilagem hialina mais espessa de todo o esqueleto humano (podendo atingir até $5    ext{ a }6    ext{ mm}$ de espessura no adulto jovem), projetada para dissipar forças de compressão que chegam a mais de $7$ vezes o peso corporal durante um agachamento profundo.
+A face articular posterior da patela é revestida pela camada de cartilagem hialina mais espessa de todo o esqueleto humano (podendo atingir até $5\text{ a }6\text{ mm}$ de espessura no adulto jovem), projetada para dissipar forças de compressão que chegam a mais de $7$ vezes o peso corporal durante um agachamento profundo.
 * **Crista Vertical Central:** Divide a face posterior em duas facetas:
   * **Faceta Lateral:** Notoriamente mais larga, longa e côncava, articula-se com a vertente lateral da tróclea femoral.
   * **Faceta Medial:** Menor e mais íngreme.
@@ -84,9 +84,9 @@ A radiografia axial de patela possui três técnicas consagradas na literatura (
 
 | Parâmetro | Método de Merchant | Método de Settegast | Método de Hughston |
 | :--- | :--- | :--- | :--- |
-| **Posicionamento do Paciente** | **Decúbito Dorsal** (confortável); pernas fletidas a **$45^\circ$** na borda da mesa ou sobre dispositivo específico. | **Decúbito Ventral** (prono); joelho fletido em ângulo agudo a **$90^\circ    ext{ a }110^\circ$**; paciente traciona o tornozelo com faixa. | **Decúbito Ventral** (prono); joelho fletido a **$50^\circ    ext{ a }60^\circ$**; pé apoiado no tubo ou suporte. |
-| **Direção e Angulação do RC** | Angulado em **$30^\circ$ Caudal** (em relação ao plano horizontal da mesa). | Angulado em **$15^\circ    ext{ a }20^\circ$ Cefálico** (tangente ao espaço femoropatelar). | Angulado em **$45^\circ$ Cefálico** (tangente à articulação). |
-| **Posição do Chassi / Receptor** | Vertical, perpendicular ao feixe, apoiado nas tíbias cerca de $30    ext{ cm}$ abaixo dos joelhos. | Horizontal na mesa, repousando sob a extremidade distal do fêmur e joelho. | Vertical ou horizontal sobre o joelho anterior. |
+| **Posicionamento do Paciente** | **Decúbito Dorsal** (confortável); pernas fletidas a **$45^\circ$** na borda da mesa ou sobre dispositivo específico. | **Decúbito Ventral** (prono); joelho fletido em ângulo agudo a **$90^\circ\text{ a }110^\circ$**; paciente traciona o tornozelo com faixa. | **Decúbito Ventral** (prono); joelho fletido a **$50^\circ\text{ a }60^\circ$**; pé apoiado no tubo ou suporte. |
+| **Direção e Angulação do RC** | Angulado em **$30^\circ$ Caudal** (em relação ao plano horizontal da mesa). | Angulado em **$15^\circ\text{ a }20^\circ$ Cefálico** (tangente ao espaço femoropatelar). | Angulado em **$45^\circ$ Cefálico** (tangente à articulação). |
+| **Posição do Chassi / Receptor** | Vertical, perpendicular ao feixe, apoiado nas tíbias cerca de $30\text{ cm}$ abaixo dos joelhos. | Horizontal na mesa, repousando sob a extremidade distal do fêmur e joelho. | Vertical ou horizontal sobre o joelho anterior. |
 | **Vantagem Clínica Principal** | **Padrão-ouro indolor:** Estudo bilateral simultâneo comparativo; relaxamento muscular completo; exame realizável com mínima dor. | Excelente abertura das facetas em pacientes sem dor aguda; visualização de fraturas verticais antigas. | Menor flexão que Settegast, relaxamento intermediário do quadríceps. |
 | **Limitação / Risco** | Requer suporte ou apoio para manter os $45^\circ$ estáveis. | ❌ **Contraindicado em trauma agudo e fraturas transversas.** | Desconfortável em pacientes idosos ou obesos em pronação. |
 
@@ -124,9 +124,9 @@ A articulação do joelho e a região patelar possuem densidade intermediária a
 $$kV = 2e + C$$
 
 * **Axial de Patela no Bucky / Grade Antidifusora:**
-  * Espessura patelar e femoral média: $e pprox 12    ext{ a }14    ext{ cm}$.
-  * Constante com grade: $C pprox 30$.
-  * Tensão: $kV = 2(13) + 30 = 56    ext{ kV}$; na prática digital de alta definição com detector direto (DR/CR), padroniza-se **$60    ext{ a }66    ext{ kV}$** com **$6{,}4    ext{ a }10    ext{ mAs}$**.
+  * Espessura patelar e femoral média: $e \approx 12\text{ a }14\text{ cm}$.
+  * Constante com grade: $C \approx 30$.
+  * Tensão: $kV = 2(13) + 30 = 56\text{ kV}$; na prática digital de alta definição com detector direto (DR/CR), padroniza-se **$60\text{ a }66\text{ kV}$** com **$6{,}4\text{ a }10\text{ mAs}$**.
   * A utilização de grade antidifusora ($R = 8:1$ ou $10:1$) é altamente recomendada para eliminar o velamento por espalhamento Compton dos tecidos moles periarticulares.
 
 ### 5.2. Radioproteção e Segurança Operacional (ANVISA RDC 611)
