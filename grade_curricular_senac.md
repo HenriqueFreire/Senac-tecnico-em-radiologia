@@ -12,9 +12,11 @@
 | Unidade Curricular | Nome / Foco | Status |
 | :--- | :--- | :---: |
 | **UC 1** | Preparar equipamentos e acessórios para exames convencionais | Concluída ✅ |
-| **UC 2** | Realizar exames radiológicos em membros inferiores e superiores | Em finalização ⏳ |
-| **UC 6** | Supervisionar funcionamento dos equipamentos e aplicação das técnicas | Em finalização ⏳ |
-| **UC 3 a 14** | Demais exames convencionais, especiais e estágio | A cursar 📌 |
+| **UC 2** | Realizar exames radiológicos em membros inferiores e superiores | Concluída ✅ |
+| **UC 6** | Supervisionar funcionamento dos equipamentos e aplicação das técnicas | Concluída ✅ |
+| **UC 16 (PI)** | Projeto Integrador Técnico em Radiologia | Em andamento ⏳ |
+| **UC 3** | Realizar exames radiológicos de tórax, abdômen e coluna vertebral | Em andamento ⏳ |
+| **UC 4 a 14** | Demais exames convencionais, especiais e estágio | A cursar 📌 |
 
 ---
 
