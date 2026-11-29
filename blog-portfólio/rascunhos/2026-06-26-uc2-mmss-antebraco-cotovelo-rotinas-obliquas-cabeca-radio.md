@@ -80,11 +80,11 @@ Portanto, para o exame de **Antebraço em AP**, a mão deve estar **rigorosament
 
 ### A. Antebraço em AP (Ântero-Posterior)
 
-* **Receptor de Imagem (Chassi)**: $30   imes 40  ext{ cm}$ ou $35   imes 43  ext{ cm}$ longitudinal, sem grade (mesa/bancada). Em pacientes adultos de estatura elevada, pode-se posicionar o membro na diagonal do chassi para acomodar ambas as articulações.
+* **Receptor de Imagem (Chassi)**: $30 \times 40\text{ cm}$ ou $35 \times 43\text{ cm}$ longitudinal, sem grade (mesa/bancada). Em pacientes adultos de estatura elevada, pode-se posicionar o membro na diagonal do chassi para acomodar ambas as articulações.
 * **Posição do Paciente**: Sentado junto à extremidade da mesa de exame, com o membro superior totalmente abduzido e estendido no mesmo plano da mesa.
 * **Alinhamento Anatômico**: Mão completamente supinada; escápula, ombro e cotovelo nivelados na mesma altura para garantir que a articulação do cotovelo não sofra rotação oblíqua.
 * **Raio Central (RC)**: Perpendicular ao ponto médio da diáfise do antebraço.
-* **DFF**: $100  ext{ cm}$.
+* **DFF**: $100\text{ cm}$.
 * **Critérios de Avaliação Técnica**:
   * Inclusão nítida e obrigatória da articulação do cotovelo proximalmente e do punho distalmente.
   * Rádio e ulna paralelos, com leve sobreposição restrita à cabeça do rádio sobre a incisura radial da ulna e nas extremidades distais.
@@ -92,7 +92,7 @@ Portanto, para o exame de **Antebraço em AP**, a mão deve estar **rigorosament
 
 ### B. Antebraço em Perfil (Lateromedial)
 
-* **Receptor de Imagem**: $30   imes 40  ext{ cm}$ longitudinal (dividido para AP/Perfil ou chassi individual).
+* **Receptor de Imagem**: $30 \times 40\text{ cm}$ longitudinal (dividido para AP/Perfil ou chassi individual).
 * **Posição do Paciente**: Sentado, cotovelo fletido a $90^\circ$. O braço, o antebraço e a mão devem repousar no mesmo plano horizontal da mesa (abaixar o ombro do paciente é essencial!).
 * **Alinhamento Anatômico**: Mão e punho em perfil rigoroso (lado ulnar apoiado, polegar apontando para cima).
 * **Raio Central (RC)**: Perpendicular à porção média do antebraço.
@@ -108,8 +108,8 @@ Portanto, para o exame de **Antebraço em AP**, a mão deve estar **rigorosament
 
 ### A. Cotovelo em AP Verdadeiro
 
-* **Posicionamento**: Membro estendido sobre o chassi ($18   imes 24  ext{ cm}$ ou $24   imes 30  ext{ cm}$), mão em supinação. Os epicôndilos medial e lateral do úmero devem estar rigorosamente equidistantes do receptor de imagem.
-* **Raio Central**: Perpendicular à articulação do cotovelo, incidindo aproximadamente $2  ext{ cm}$ distal à linha interepicondilar média.
+* **Posicionamento**: Membro estendido sobre o chassi ($18 \times 24\text{ cm}$ ou $24 \times 30\text{ cm}$), mão em supinação. Os epicôndilos medial e lateral do úmero devem estar rigorosamente equidistantes do receptor de imagem.
+* **Raio Central**: Perpendicular à articulação do cotovelo, incidindo aproximadamente $2\text{ cm}$ distal à linha interepicondilar média.
 * **Critérios Técnicos**: Espaço articular úmero-radial aberto; cabeça, colo e tuberosidade do rádio levemente sobrepostos à incisura radial da ulna; olécrano alojado na fossa do olécrano.
 
 > 💡 **Manejo de Trauma com Restrição de Extensão**:  
@@ -122,7 +122,7 @@ Portanto, para o exame de **Antebraço em AP**, a mão deve estar **rigorosament
 ### B. Cotovelo em Perfil Rigoroso a $90^\circ$ e o Diagnóstico dos Coxins Gordurosos
 
 * **Posicionamento**: Cotovelo fletido a $90^\circ$, face ulnar do antebraço e mão em contato com o chassi, polegar voltado para cima. Ombro rebaixado até o nível da mesa.
-* **Raio Central**: Perpendicular ao centro da articulação do cotovelo (aproximadamente $2  ext{ cm}$ lateral ao epicôndilo medial / sobre o côndilo lateral).
+* **Raio Central**: Perpendicular ao centro da articulação do cotovelo (aproximadamente $2\text{ cm}$ lateral ao epicôndilo medial / sobre o côndilo lateral).
 * **Importância Crítica da Flexão de $90^\circ$**:
   1. Abre o espaço articular úmero-ulnar e afasta o processo olécrano da fossa umeral posterior.
   2. Relaxa as estruturas capsulares e permite a inspeção dos **coxins gordurosos periarticulares (*fat pads*)**.
@@ -193,7 +193,7 @@ graph TD
 
 ## ⚡ 6. Otimização de Fatores Técnicos, Dosimetria e Proteção Radiológica
 
-Para exames de extremidades do membro superior (antebraço e cotovelo), as espessuras anatômicas variam tipicamente entre $6  ext{ cm}$ e $9  ext{ cm}$.
+Para exames de extremidades do membro superior (antebraço e cotovelo), as espessuras anatômicas variam tipicamente entre $6\text{ cm}$ e $9\text{ cm}$.
 
 ### Cálculo da Tensão de Tubo ($kV$)
 
@@ -205,17 +205,17 @@ Onde:
 * $e$: Espessura anatômica mensurada com o espessômetro ($cm$).
 * $C$: Constante do equipamento radiográfico (tipicamente entre $25$ e $30$ para radiografia direta/CR de extremidades sem grade).
 
-Para uma espessura média de cotovelo de $e = 7  ext{ cm}$ e constante $C = 28$:
+Para uma espessura média de cotovelo de $e = 7\text{ cm}$ e constante $C = 28$:
 
-$$kV = (2   imes 7) + 28 = 14 + 28 = 42  ext{ kV}$$
+$$kV = (2 \times 7) + 28 = 14 + 28 = 42\text{ kV}$$
 
-Na prática com sistemas digitais (CR/DR), ajusta-se a faixa operacional para **$50  ext{ kV}$ a $55  ext{ kV}$** com mAs reduzido ($2{,}0  ext{ a }3{,}2  ext{ mAs}$), garantindo penetração adequada das estruturas trabeculares ósseas com menor dose superficial na pele.
+Na prática com sistemas digitais (CR/DR), ajusta-se a faixa operacional para **$50\text{ kV}$ a $55\text{ kV}$** com mAs reduzido ($2{,}0\text{ a }3{,}2\text{ mAs}$), garantindo penetração adequada das estruturas trabeculares ósseas com menor dose superficial na pele.
 
 ### Diretrizes de Biossegurança e ALARA
 
-1. **Uso de Grade Antidifusora**: Não se utiliza Potter-Bucky nem grade antidifusora para antebraço e cotovelo, pois a espessura é inferior a $10  ext{ cm}$ e a geração de radiação espalhada é mínima. O chassi é exposto diretamente sobre a bancada, o que reduz a dose necessária em até $3  ext{ vezes}$ em comparação com exposições em grade.
+1. **Uso de Grade Antidifusora**: Não se utiliza Potter-Bucky nem grade antidifusora para antebraço e cotovelo, pois a espessura é inferior a $10\text{ cm}$ e a geração de radiação espalhada é mínima. O chassi é exposto diretamente sobre a bancada, o que reduz a dose necessária em até $3\text{ vezes}$ em comparação com exposições em grade.
 2. **Colimação Quadrilateral Rigorosa**: Colimar estreitamente os quatro lados aos limites anatômicos de interesse. A colimação reduz o volume irradiado, atenua o espalhamento Compton e otimiza o contraste do trabeculado ósseo e dos coxins gordurosos.
-3. **Proteção Gonadal do Paciente**: Como o paciente permanece sentado de lado junto à mesa de exame, suas gônadas ficam na linha de dispersão lateral da radiação. O posicionamento de um **avental de chumbo ($0{,}5  ext{ mm Pb}$)** sobre a pelve do paciente é mandatório durante todo o procedimento.
+3. **Proteção Gonadal do Paciente**: Como o paciente permanece sentado de lado junto à mesa de exame, suas gônadas ficam na linha de dispersão lateral da radiação. O posicionamento de um **avental de chumbo ($0{,}5\text{ mm Pb}$)** sobre a pelve do paciente é mandatório durante todo o procedimento.
 
 ---
 
@@ -223,12 +223,12 @@ Na prática com sistemas digitais (CR/DR), ajusta-se a faixa operacional para **
 
 | Estrutura / Incidência | Chassi | Alinhamento Anatômico | Raio Central (RC) | Ponto Chave de Qualidade |
 |:---|:---:|:---|:---|:---|
-| **Antebraço AP** | $30  imes 40$ long. | Mão supinada, cotovelo estendido, epicôndilos paralelos | Perpendicular ao ponto médio da diáfise | Punho e cotovelo inclusos; rádio e ulna sem cruzar |
-| **Antebraço Perfil** | $30  imes 40$ long. | Cotovelo fletido a $90^\circ$, mão em perfil (polegar p/ cima), ombro rebaixado | Perpendicular ao ponto médio da diáfise | Sobreposição umeral proximal e rádio-ulnar distal |
-| **Cotovelo AP** | $18  imes 24$ transv. | Cotovelo estendido a $180^\circ$, mão supinada | Perpendicular, $2  ext{ cm}$ distal à linha interepicondilar | Espaço úmero-radial aberto; olécrano na fossa |
-| **Cotovelo Perfil** | $18  imes 24$ transv. | Flexão rigorosa de $90^\circ$, epicôndilos sobrepostos | Perpendicular ao côndilo lateral | Avaliação obrigatória do coxim gorduroso (*fat pad*) |
-| **Cotovelo Oblíqua Externa** | $18  imes 24$ transv. | Rotação lateral de $45^\circ$ do membro estendido | Perpendicular à fossa articular | Cabeça e colo do rádio completamente dissociados |
-| **Cotovelo Oblíqua Interna** | $18  imes 24$ transv. | Pronação e rotação medial de $45^\circ$ | Perpendicular à fossa articular | Processo coronóide da ulna projetado em perfil |
+| **Antebraço AP** | $30 \times 40$ long. | Mão supinada, cotovelo estendido, epicôndilos paralelos | Perpendicular ao ponto médio da diáfise | Punho e cotovelo inclusos; rádio e ulna sem cruzar |
+| **Antebraço Perfil** | $30 \times 40$ long. | Cotovelo fletido a $90^\circ$, mão em perfil (polegar p/ cima), ombro rebaixado | Perpendicular ao ponto médio da diáfise | Sobreposição umeral proximal e rádio-ulnar distal |
+| **Cotovelo AP** | $18 \times 24$ transv. | Cotovelo estendido a $180^\circ$, mão supinada | Perpendicular, $2\text{ cm}$ distal à linha interepicondilar | Espaço úmero-radial aberto; olécrano na fossa |
+| **Cotovelo Perfil** | $18 \times 24$ transv. | Flexão rigorosa de $90^\circ$, epicôndilos sobrepostos | Perpendicular ao côndilo lateral | Avaliação obrigatória do coxim gorduroso (*fat pad*) |
+| **Cotovelo Oblíqua Externa** | $18 \times 24$ transv. | Rotação lateral de $45^\circ$ do membro estendido | Perpendicular à fossa articular | Cabeça e colo do rádio completamente dissociados |
+| **Cotovelo Oblíqua Interna** | $18 \times 24$ transv. | Pronação e rotação medial de $45^\circ$ | Perpendicular à fossa articular | Processo coronóide da ulna projetado em perfil |
 
 ---
 
