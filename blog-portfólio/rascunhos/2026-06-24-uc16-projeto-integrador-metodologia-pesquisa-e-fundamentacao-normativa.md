@@ -46,7 +46,7 @@ Para sustentar as hipóteses do projeto, a pesquisa deve se apoiar nos tratados 
 | :--- | :--- | :--- |
 | **Tratado de Posicionamento Radiográfico e Anatomia Associada** | *Kenneth L. Bontrager* | Padrões de alinhamento, rotinas de incidências, prevenção de distorções e critérios de qualidade da imagem. |
 | **Ciência Radiológica para Tecnologistas: Física, Biologia e Proteção** | *Stewart C. Bushong* | Fundamentos de física do feixe, atenuação, dosimetria, efeito Compton e radiobiologia. |
-| **Técnicas Radiográficas** | *Almir Inácio Biasoli Jr.* | Aplicação prática de fatores radiográficos, constante do aparelho ($C$), e rotinas hospitalares no SUS. |
+| **Técnicas Radiográficas** | *Antonio Biasoli Jr.* | Aplicação prática de fatores radiográficos, constante do aparelho ($C$), e rotinas hospitalares no SUS. |
 
 ---
 
